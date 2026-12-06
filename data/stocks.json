@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 09:06",
-  "updated_at_iso": "2026-12-06T09:06:30.936240+09:00",
+  "updated_at": "2026-12-06 16:03",
+  "updated_at_iso": "2026-12-06T16:03:09.077024+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -519,17 +519,17 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "AI 칩보다 '땅콩버터샌드위치' 투자 열풍…월가, 식료품에 빠지다",
-      "source": "머니투데이",
-      "pub_date": "2026-12-03T11:36:10+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzekxoenVabGJ4TDNwdmpjajlydmVqSDVkRERCN21kaUlBR0RFU2RoZjlvbVNPTzE2Z180dUVaUi1zV0hidE82ckRDa2hieW1lODRzV2RJYzhBemx6dDZIWGFZLTJoc0dPWXROdTN30gFuQVVfeXFMUHN6TGh6dVpsYnhMM3B2amNqOXJ2ZWpINWREREI3bWRpSUFHREVTZGhmOW9tU09PMTZnXzR1RVpSLXNXSGJ0TzZyRENraGJ5bWU4NHNXZEljOEF6bHp0NkhYYVktMmhzR09ZdE51M3c?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
       "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수 완료",
       "source": "지디넷코리아",
       "pub_date": "2026-12-02T15:34:15+09:00",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJOFRLcHNFQXdGdEVsd3JBSmpkODZxckV4c0d5UTEwSU9fcjlncjZpX0ZLWFVlRExMUjFOc0dsX0d5cVZFVGVZa3pTcWZaeXpWNDY3aVlR?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수",
+      "source": "IT조선",
+      "pub_date": "2026-12-02T13:41:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oTlJyQXdMWWJ1azF3akNtb2lCRGtXVDZkSTEtYlMtdDBwWnU1Q291VVV1U3hZSjF5YmxzdUVuYnhqZXowY0ZVU1NKMF9xbWVxMlp4QTJFVng2Mno2Mk5KQ0tGY2g5M1JPQVVGQlc0X3LSAXRBVV95cUxQbUFKOXUxU1F4U25TZGZZc0VaYjZoVWdlaEtDei1VNmk5eVhad0NQWWRkdmMtLXNkRzFXQ01YQzZIN0FaRUJOLXVSWGtNM1ZNdUZUam1qd3lCbjVZUjBDZ000ZlBTYnBlZ1JaUTlSRTFYZmN1Qw?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -540,13 +540,6 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "곽동신 한미반도체 회장, 100억 규모 회사 주식 추가 매수",
-      "source": "뉴시스",
-      "pub_date": "2026-12-02T11:47:26+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNlZ0ZnZocWRVV0d5eW93a1FLMlN1RG4wcEpMdng4MkJ5VGVjZUZuV3lIU3hBdmc3Uk1sTWdPbUwtaGIzc3gtdUw4N2ViSFdQRjNuMmp3Q0tPalRDdmxucdIBeEFVX3lxTE16V09LV3M1N3BOa2VXSk1ZZWtlRHo4bFZVaU9zNmJWemlpLXgwZmpaVnhsX1ZXN3pNTk50RE1WQmRNMlZDMFZmUGp6TVpxZDBxVG9hSEI2YTAxR0lVTmpKMmxKTEE3WTFnQXFQSFRnQ00yTXFxb1owdw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
       "title": "美 AI 반도체 랠리에 삼전·하이닉스 프리마켓 2~3%대 상승 [이런국장 저런주식]",
       "source": "서울경제",
       "pub_date": "2026-12-02T08:22:41+09:00",
@@ -554,10 +547,17 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-      "source": "The Motley Fool",
-      "pub_date": "2026-11-30T18:02:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTW9wVlJYLUNCWDdjbjZ2UDNqVHRPM2NmdE56N0Fxbk1RQTVjWXNoLV81aVZud253UXZ3cXJOZG9kZjIzSG1yN0FqUEl5LUlHdWZZTkhZd1RfMkxycnRYck9sZmljMXRSemFIemhfNmVacENNaUp1ampuVTZUazJjX1JyMDRnNTFzamFJT202dV9hTDlGYTZ4NDJqZWpkclVWV3Z6Z3MzX040VTNiQk91b2FqTXExYk9GNFJPdndWQkhuQzF2Q1B6djktUmhxd3dfN0Zmay1LY0NaNTl3MlRWMlJheEJiQ1N6RllsSy12emV1UQ?oc=5",
+      "title": "국채금리 5% 돌파에도 반도체 급등, AI 주식은 바닥을 다지고 있을까?",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_date": "2026-12-02T07:29:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTdzcm53TU1uXzMyYlBONEdmMTlXUzd1S0I3SEk3MUthRVdjaHRVSk41ci1LWkc3OEVKeFU1RzdTYU5JNjhFLW5ZRF9ocS1JaEIyVXhTX3hYUzJGdWlXOXNBWmlXZzJ2bVpoNzFpbXRlWjc2U21fWXZWZUNTNVZISDNVSUdvTjhzS1F3?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "Druckenmiller Rebuys Palantir as AI Revenue Surges",
+      "source": "Demokratis.co.id",
+      "pub_date": "2026-12-01T21:31:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaFVOaWpvbXBhRW1HTEI3Rm15aU41WUppTFVhUEc5cnIwQ0JGcEQ5dnlJUnNpeTRxTjVTM09wS0YzdTRBRzVPYzdmSXVQMWZ3NWUzQlJyNGd2Uy1Jamt0ejhJN09TUHNZQXV6NjZvYTN5VVRSX1E?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     }
   ],
