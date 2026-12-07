@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 16:03",
-  "updated_at_iso": "2026-12-06T16:03:09.077024+09:00",
+  "updated_at": "2026-12-07 09:16",
+  "updated_at_iso": "2026-12-07T09:16:48.058524+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -415,9 +415,6 @@
       "change": -84000.0,
       "change_pct": -6.28,
       "spark": [
-        1396000.0,
-        1264000.0,
-        1132000.0,
         1136000.0,
         1212000.0,
         1277000.0,
@@ -440,10 +437,10 @@
         1253000.0
       ],
       "market_time": "2026-12-04 15:30",
-      "day_high": 1431000.0,
-      "day_low": 1245000.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 2987000.0,
-      "week52_low": 525000.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -457,9 +454,6 @@
       "change": -12200.0,
       "change_pct": -6.07,
       "spark": [
-        218000.0,
-        201500.0,
-        188700.0,
         189900.0,
         198900.0,
         206000.0,
@@ -482,10 +476,10 @@
         188800.0
       ],
       "market_time": "2026-12-04 15:30",
-      "day_high": 210500.0,
-      "day_low": 188400.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 374500.0,
-      "week52_low": 102700.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -495,13 +489,6 @@
       "source": "Simply Wall St",
       "pub_date": "2026-12-04T10:09:21+09:00",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0xRWE1SY21rWWh5NVc1SEc2UUs1ck5fMnBkeU1IYzJ6UFI4WmhVS2NNUzMwR0FVQ3hOZ29TeHBCMXJ4Q012ZUJnSlMtM0dfcXZaWXltWklBck9KczdyYy1jTWdMU3B2eTlxdjZUelB3MmZQOGtBN2FuMDd3c0N4d2JnQkdsRHNqbVFmLXZjZ2tfd0NxLWJMbTBhRF9UVU5DdG0zdUtXbWzSAa4BQVVfeXFMTlBHS2dpN0ZDUWp5djBNNWpLMGNKVkt2WXg2X3E5aGRtWDZ6OThnRFlzLWRTclNUNHNtNHp5LTdZU1NEX2lDNzhLMEgtbUlwMVpPMDl3SEJVVW5yTWFCekRyU2pnY19PSmcyTHQtR0wwaHZya2E5bHk0THZBWmstRURnVzFQVFN5QlZKVGhXcDlVMVI0bHB0dDljQVY0QWppMnNOUDdGNHRSdEdGZ2JR?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "[박정식의 국내 주식시황] 美 반도체 반등에 코스피 5500선 돌파…다음 목표는 5870선",
-      "source": "뉴스퀘스트",
-      "pub_date": "2026-12-04T08:19:41+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GamlVd0hDUS1XVktVenlvdlpOQVhpWHJaUmxFc3owUUxrek0yUEp5Vkk0YkZJOHdVRE5FR2JQcmhvcWc4eUZxSnNiaElSakNES1BzYmR6cWZpUjFScHZHa3F1VkRJMDFuMjREZ3BQVQ?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -526,17 +513,10 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수",
-      "source": "IT조선",
-      "pub_date": "2026-12-02T13:41:32+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oTlJyQXdMWWJ1azF3akNtb2lCRGtXVDZkSTEtYlMtdDBwWnU1Q291VVV1U3hZSjF5YmxzdUVuYnhqZXowY0ZVU1NKMF9xbWVxMlp4QTJFVng2Mno2Mk5KQ0tGY2g5M1JPQVVGQlc0X3LSAXRBVV95cUxQbUFKOXUxU1F4U25TZGZZc0VaYjZoVWdlaEtDei1VNmk5eVhad0NQWWRkdmMtLXNkRzFXQ01YQzZIN0FaRUJOLXVSWGtNM1ZNdUZUam1qd3lCbjVZUjBDZ000ZlBTYnBlZ1JaUTlSRTFYZmN1Qw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
       "title": "곽동신 회장, 한미반도체 주식 100억 원 추가 매수",
-      "source": "뉴스1",
-      "pub_date": "2026-12-02T12:02:53+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZ0R4ekVyaWJ5bEs2SW00OXc5LUliSUROdnVZZXRiTFdfT0tfSEx1bXlBVmNpa2xRV3RIUHBCTk54UFZFVEhqanlfeUNMMWxKMU1oc2NlLXdkSDBycTVPZnd2cU0?oc=5",
+      "source": "증권일보",
+      "pub_date": "2026-12-02T12:52:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90UDBBck1ZaHV6Mk1IRDg2M2liMXJ3elNReEdsOE1MaWdqRXczY1RMR3YwQzJmTDIwcXhiOUVObl8xeTNMSGQzVXUzd3B4ekpWc292NU5qMDFjZnZ0TFpseg?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -554,10 +534,24 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "Druckenmiller Rebuys Palantir as AI Revenue Surges",
-      "source": "Demokratis.co.id",
-      "pub_date": "2026-12-01T21:31:29+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaFVOaWpvbXBhRW1HTEI3Rm15aU41WUppTFVhUEc5cnIwQ0JGcEQ5dnlJUnNpeTRxTjVTM09wS0YzdTRBRzVPYzdmSXVQMWZ3NWUzQlJyNGd2Uy1Jamt0ejhJN09TUHNZQXV6NjZvYTN5VVRSX1E?oc=5",
+      "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+      "source": "The Motley Fool",
+      "pub_date": "2026-11-30T18:02:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTW9wVlJYLUNCWDdjbjZ2UDNqVHRPM2NmdE56N0Fxbk1RQTVjWXNoLV81aVZud253UXZ3cXJOZG9kZjIzSG1yN0FqUEl5LUlHdWZZTkhZd1RfMkxycnRYck9sZmljMXRSemFIemhfNmVacENNaUp1ampuVTZUazJjX1JyMDRnNTFzamFJT202dV9hTDlGYTZ4NDJqZWpkclVWV3Z6Z3MzX040VTNiQk91b2FqTXExYk9GNFJPdndWQkhuQzF2Q1B6djktUmhxd3dfN0Zmay1LY0NaNTl3MlRWMlJheEJiQ1N6RllsSy12emV1UQ?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+      "source": "The Globe and Mail",
+      "pub_date": "2026-11-29T00:09:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRWxZbjNVdE52WjVXakRlRVJEYTBUZldhaUItMENhV2d6ZUEtNXh4OW1DOFVvaWdCSXdTSjFuRllyX19JZ2QyN0VxTmFpdzB2UDYyM29sUzNmYWIwZUptc0ZXdXdGWlF4REd0OGZnTnFScENQdnRwSU5jT3NqZGRlaGxWZU9tc3dQV1Nta3dLZWs4YnZLeWJKUmVHRGk2dVNKTlphSklHczhGWFNKWThzdFV0VElTMUU3eVAwMHA2cDFsMkUzQTVXajk5WFgtRUhINFhmbzhHUldpclZzd0Q1VXViMV9ickZTSm82RmIyRDU1ZzBSRnFnWFJVbk0xUnJkdF9mUzNwR2pNUQ?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Nvidia's faster growth and cheaper valuation ma...",
+      "source": "Pluang",
+      "pub_date": "2026-11-28T23:47:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUR4bHd1VFAtVFJkSTZiT1hNbG9NaGstbUVXRDYzRU4yeGFPVkI1VjNjOTAxRWZiRThfZDZUY3hSMndmTExYd2FWdkppbV9kMGYxN2xBckY5YkI0TUltYU9oNTFoYTJwWjR1YmZUZkNPblNFZ0F1dGR0MUFmMjVPbWdlWlRZLUJlQXdr?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     }
   ],
