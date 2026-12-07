@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 09:16",
-  "updated_at_iso": "2026-12-07T09:16:48.058524+09:00",
+  "updated_at": "2026-12-07 16:02",
+  "updated_at_iso": "2026-12-07T16:02:40.046878+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1253000.0,
-      "prev_close": 1337000.0,
-      "change": -84000.0,
-      "change_pct": -6.28,
+      "price": 1234000.0,
+      "prev_close": 1253000.0,
+      "change": -19000.0,
+      "change_pct": -1.52,
       "spark": [
         1136000.0,
         1212000.0,
@@ -434,13 +434,14 @@
         1260000.0,
         1291000.0,
         1337000.0,
-        1253000.0
+        1253000.0,
+        1234000.0
       ],
-      "market_time": "2026-12-04 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-07 15:30",
+      "day_high": 1285000.0,
+      "day_low": 1207000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -449,10 +450,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 188800.0,
-      "prev_close": 201000.0,
-      "change": -12200.0,
-      "change_pct": -6.07,
+      "price": 185500.0,
+      "prev_close": 188800.0,
+      "change": -3300.0,
+      "change_pct": -1.75,
       "spark": [
         189900.0,
         198900.0,
@@ -473,13 +474,14 @@
         193200.0,
         195500.0,
         201000.0,
-        188800.0
+        188800.0,
+        185500.0
       ],
-      "market_time": "2026-12-04 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-07 15:30",
+      "day_high": 193700.0,
+      "day_low": 183100.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -520,13 +522,6 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "美 AI 반도체 랠리에 삼전·하이닉스 프리마켓 2~3%대 상승 [이런국장 저런주식]",
-      "source": "서울경제",
-      "pub_date": "2026-12-02T08:22:41+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83ZGF1VXBPUm5mQzc3VDFGZnFWSWNnLWR3QVR4TmNNNjRWdFc4UkJIR3hDd1JFcHpXN3JuU3Mtam5hSTRkSXo4dEVCNXlRYlZCNVHSAVNBVV95cUxObHdKM1c0TktVSW0zVlpNTmdUbFhNMFlOVzlCUWdUM3IxV1l5X2xydmdMY0lTZkZnY1J5TUFyZmJTQUVGVkl6dW1qRzA4cTRWWDYxWQ?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
       "title": "국채금리 5% 돌파에도 반도체 급등, AI 주식은 바닥을 다지고 있을까?",
       "source": "네이버 프리미엄콘텐츠",
       "pub_date": "2026-12-02T07:29:00+09:00",
@@ -534,17 +529,17 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-      "source": "The Motley Fool",
-      "pub_date": "2026-11-30T18:02:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTW9wVlJYLUNCWDdjbjZ2UDNqVHRPM2NmdE56N0Fxbk1RQTVjWXNoLV81aVZud253UXZ3cXJOZG9kZjIzSG1yN0FqUEl5LUlHdWZZTkhZd1RfMkxycnRYck9sZmljMXRSemFIemhfNmVacENNaUp1ampuVTZUazJjX1JyMDRnNTFzamFJT202dV9hTDlGYTZ4NDJqZWpkclVWV3Z6Z3MzX040VTNiQk91b2FqTXExYk9GNFJPdndWQkhuQzF2Q1B6djktUmhxd3dfN0Zmay1LY0NaNTl3MlRWMlJheEJiQ1N6RllsSy12emV1UQ?oc=5",
+      "title": "Druckenmiller Rebuys Palantir as AI Revenue Surges",
+      "source": "Demokratis.co.id",
+      "pub_date": "2026-12-01T21:31:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaFVOaWpvbXBhRW1HTEI3Rm15aU41WUppTFVhUEc5cnIwQ0JGcEQ5dnlJUnNpeTRxTjVTM09wS0YzdTRBRzVPYzdmSXVQMWZ3NWUzQlJyNGd2Uy1Jamt0ejhJN09TUHNZQXV6NjZvYTN5VVRSX1E?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
-      "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
-      "source": "The Globe and Mail",
-      "pub_date": "2026-11-29T00:09:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRWxZbjNVdE52WjVXakRlRVJEYTBUZldhaUItMENhV2d6ZUEtNXh4OW1DOFVvaWdCSXdTSjFuRllyX19JZ2QyN0VxTmFpdzB2UDYyM29sUzNmYWIwZUptc0ZXdXdGWlF4REd0OGZnTnFScENQdnRwSU5jT3NqZGRlaGxWZU9tc3dQV1Nta3dLZWs4YnZLeWJKUmVHRGk2dVNKTlphSklHczhGWFNKWThzdFV0VElTMUU3eVAwMHA2cDFsMkUzQTVXajk5WFgtRUhINFhmbzhHUldpclZzd0Q1VXViMV9ickZTSm82RmIyRDU1ZzBSRnFnWFJVbk0xUnJkdF9mUzNwR2pNUQ?oc=5",
+      "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+      "source": "Nasdaq",
+      "pub_date": "2026-11-30T18:22:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUt2MFFobnZKQVZsVjc0MzFrR1ZLS3ZZX3B1QVpQUjZpSS1jVFBfZFhhTlI0bmVxUWpxN2l4eElTeUNrNkFDTFpsYXY1QV9RTFNuTUE1TGFvZE41UjJhT0RxdkhLVUN6VFBlTjZrQkFkUXAySkdOeE5xV2tkRDhiVklnR1lGNzQ1TkdQNXJMOGRKTWdEUVVGRGVzbG55cl84dHRMTTJOZ3piNW5Ua09ENTRQV1JZbldRbEF3Tg?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -552,6 +547,13 @@
       "source": "Pluang",
       "pub_date": "2026-11-28T23:47:16+09:00",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUR4bHd1VFAtVFJkSTZiT1hNbG9NaGstbUVXRDYzRU4yeGFPVkI1VjNjOTAxRWZiRThfZDZUY3hSMndmTExYd2FWdkppbV9kMGYxN2xBckY5YkI0TUltYU9oNTFoYTJwWjR1YmZUZkNPblNFZ0F1dGR0MUFmMjVPbWdlWlRZLUJlQXdr?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+      "source": "The Motley Fool",
+      "pub_date": "2026-11-28T23:24:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnF4WWFUX1BLUEIwUE1sWEUyUXdPeERRT25GdFdLSlBTc3dGRVcwRHpVeWdMMjlGMnE5QUZObnppSGZvSlpBRzZDWmstZXB6eHQtRElndC1LRHVKREhfQy1zdVNqZnluQV91d3V5VG9QN3Y0Zk5tdWZhUFVJeWt0QlVmMDg3OWRSZ2JjZjA1dEl4OS1sT05odmVBNnBZLVJxX3V3N3NVYnRaRkRMNncyX0dXOVhCMlRhT2V6bGNFT1VEeld5LWwwWC1VaktoaTFy?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     }
   ],
