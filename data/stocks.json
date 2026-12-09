@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 09:03",
-  "updated_at_iso": "2026-12-09T09:03:36.827112+09:00",
+  "updated_at": "2026-12-09 16:03",
+  "updated_at_iso": "2026-12-09T16:03:42.523252+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1270000.0,
-      "prev_close": 1234000.0,
-      "change": 36000.0,
-      "change_pct": 2.92,
+      "price": 1229000.0,
+      "prev_close": 1270000.0,
+      "change": -41000.0,
+      "change_pct": -3.23,
       "spark": [
         1136000.0,
         1212000.0,
@@ -436,13 +436,14 @@
         1337000.0,
         1253000.0,
         1234000.0,
-        1270000.0
+        1270000.0,
+        1229000.0
       ],
-      "market_time": "2026-12-08 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-09 15:30",
+      "day_high": 1255000.0,
+      "day_low": 1226000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -451,10 +452,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 187000.0,
-      "prev_close": 185500.0,
-      "change": 1500.0,
-      "change_pct": 0.81,
+      "price": 182400.0,
+      "prev_close": 187000.0,
+      "change": -4600.0,
+      "change_pct": -2.46,
       "spark": [
         189900.0,
         198900.0,
@@ -477,13 +478,14 @@
         201000.0,
         188800.0,
         185500.0,
-        187000.0
+        187000.0,
+        182400.0
       ],
-      "market_time": "2026-12-08 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-09 15:30",
+      "day_high": 184200.0,
+      "day_low": 181200.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
