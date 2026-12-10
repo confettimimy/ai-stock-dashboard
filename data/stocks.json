@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 09:05",
-  "updated_at_iso": "2026-12-10T09:05:26.579790+09:00",
+  "updated_at": "2026-12-10 16:06",
+  "updated_at_iso": "2026-12-10T16:06:20.365423+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1229000.0,
-      "prev_close": 1270000.0,
-      "change": -41000.0,
-      "change_pct": -3.23,
+      "price": 1268000.0,
+      "prev_close": 1229000.0,
+      "change": 39000.0,
+      "change_pct": 3.17,
       "spark": [
         1212000.0,
         1277000.0,
@@ -436,13 +436,14 @@
         1253000.0,
         1234000.0,
         1270000.0,
-        1229000.0
+        1229000.0,
+        1268000.0
       ],
-      "market_time": "2026-12-09 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-10 15:30",
+      "day_high": 1312000.0,
+      "day_low": 1250000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -451,10 +452,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 182400.0,
-      "prev_close": 187000.0,
-      "change": -4600.0,
-      "change_pct": -2.46,
+      "price": 186900.0,
+      "prev_close": 182400.0,
+      "change": 4500.0,
+      "change_pct": 2.47,
       "spark": [
         198900.0,
         206000.0,
@@ -477,17 +478,39 @@
         188800.0,
         185500.0,
         187000.0,
-        182400.0
+        182400.0,
+        186900.0
       ],
-      "market_time": "2026-12-09 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-10 15:30",
+      "day_high": 191700.0,
+      "day_low": 184100.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "[모닝 경제 브리핑] 美 증시, 연준 금리 인상에도 장기금리 하락에 보합 마감…반도체·AI 인프라주 강세",
+      "source": "프리진경제",
+      "pub_date": "2026-12-10T08:47:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bEhlcHE4dVpoZVdNdVM2Vlg2QXBRV3V1bF94TkxaT0daNEQtdWNpbmljSmtxa0JhZ0JhU1h0OENUNnh6RGcwT01QaHJQdUlBa0JtZTh3WUc4QmFwLUM5bXVBb3M5V0xoMnpERA?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "Why I’m Buying the Dip: 3 US Stocks That Are Down More Than 22% but Are 2030 Winners",
+      "source": "The Smart Investor",
+      "pub_date": "2026-12-10T08:30:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTEzeEcxU2pOWXNmTVVRWXhRT3otLUJaNzF5d1NWYm1UTk5BVHFFekJoVVR4TzZFZDg2NExIZHFzRWxkc3FQSmJCNl9QbF9NdDVZVXlkbEFHdXdEaHNPZTNROTlNWEdkX0dZcXhleVA2b2E4c1RWSVZVdC1oZ0lsWHNMTmpTRmJ4c1dsSFdmbFNXUlNJS2JodlRYUTR2S0g1YzdFTHVlYXRTQ3lUb1VDb3FoeTE?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
+      "source": "한국경제",
+      "pub_date": "2026-12-10T07:47:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
+      "query": "AI 반도체 주식"
+    },
     {
       "title": "80% 상승 가능한 반도체 주식, SK하이닉스, 삼성전자 투자자도 꼭 보세요.",
       "source": "네이버 프리미엄콘텐츠",
@@ -535,27 +558,6 @@
       "source": "네이버 프리미엄콘텐츠",
       "pub_date": "2026-12-03T22:24:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPal92UXNsRi1JTmpMZUVlNlVMajNILUhhZjc1M2Z0VWp0NDFBVlpSOUhqU1g0dmZzMGY3ZERGUTl3YkZIdS11d0k1VURwMlMyTGh5aUVvcE1JMDVKNzRfeG5fUGFFVUZqTDN3U0U2ckVzT1B0OG5qLXlkb2VsU2llbHpybUVNSUJlQnhR?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "Cathie Wood's ARK Offloads $6.2 Million in Tech Shares, Cuts Nvidia, Palantir, CrowdStrike Stakes",
-      "source": "BigGo Finance",
-      "pub_date": "2026-12-03T17:36:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVld2Q0dSZEl4ZmEwU2tqYkl4R2FIeHNVdGl2RjNBMmlteEVzZVpiYVdnaTB1UDNDanZHZ1hNWkVPU09FRm10QURlVXN4aWd6SXBYamdVOWdPZV9nSndvQWlySUQzX3l0Xy1YZ3lYbDhzLVFvS3c?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수 완료",
-      "source": "지디넷코리아",
-      "pub_date": "2026-12-02T15:34:15+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJOFRLcHNFQXdGdEVsd3JBSmpkODZxckV4c0d5UTEwSU9fcjlncjZpX0ZLWFVlRExMUjFOc0dsX0d5cVZFVGVZa3pTcWZaeXpWNDY3aVlR?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "곽동신 회장, 한미반도체 주식 100억 원 추가 매수",
-      "source": "뉴스1",
-      "pub_date": "2026-12-02T12:02:53+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZ0R4ekVyaWJ5bEs2SW00OXc5LUliSUROdnVZZXRiTFdfT0tfSEx1bXlBVmNpa2xRV3RIUHBCTk54UFZFVEhqanlfeUNMMWxKMU1oc2NlLXdkSDBycTVPZnd2cU0?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
