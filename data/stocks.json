@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 09:04",
-  "updated_at_iso": "2026-12-11T09:04:39.257768+09:00",
+  "updated_at": "2026-12-11 16:04",
+  "updated_at_iso": "2026-12-11T16:04:40.594925+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1268000.0,
-      "prev_close": 1229000.0,
-      "change": 39000.0,
-      "change_pct": 3.17,
+      "price": 1165000.0,
+      "prev_close": 1268000.0,
+      "change": -103000.0,
+      "change_pct": -8.12,
       "spark": [
         1277000.0,
         1254000.0,
@@ -436,13 +436,14 @@
         1234000.0,
         1270000.0,
         1229000.0,
-        1268000.0
+        1268000.0,
+        1165000.0
       ],
-      "market_time": "2026-12-10 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-11 15:30",
+      "day_high": 1198000.0,
+      "day_low": 1163000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -451,10 +452,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 186900.0,
-      "prev_close": 182400.0,
-      "change": 4500.0,
-      "change_pct": 2.47,
+      "price": 175900.0,
+      "prev_close": 186900.0,
+      "change": -11000.0,
+      "change_pct": -5.89,
       "spark": [
         206000.0,
         208000.0,
@@ -477,22 +478,30 @@
         185500.0,
         187000.0,
         182400.0,
-        186900.0
+        186900.0,
+        175900.0
       ],
-      "market_time": "2026-12-10 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-11 15:30",
+      "day_high": 179300.0,
+      "day_low": 175900.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
     {
-      "title": "[모닝 경제 브리핑] 美 증시, 연준 금리 인상에도 장기금리 하락에 보합 마감…반도체·AI 인프라주 강세",
+      "title": "[모닝 경제 브리핑] 매파 연준·엔스케일 쇼크·엔비디아 악재 삼중고… 뉴욕증시 3%대 급락, AI·반도체 ‘패닉 셀’",
       "source": "프리진경제",
-      "pub_date": "2026-12-10T08:47:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bEhlcHE4dVpoZVdNdVM2Vlg2QXBRV3V1bF94TkxaT0daNEQtdWNpbmljSmtxa0JhZ0JhU1h0OENUNnh6RGcwT01QaHJQdUlBa0JtZTh3WUc4QmFwLUM5bXVBb3M5V0xoMnpERA?oc=5",
+      "pub_date": "2026-12-11T08:33:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jV3JZdjg2dW14SEFYYmRQNzJTN2o3N2NwczYwdE03ZHMxVEg4ZVlvTVUzakZTZjk1QU9GNC1ReFZxaUZETVJnZ01qMWM5czNaeThQWjJadVVMRmRqcW9aTUJDU0E4X3JoaWpFRw?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "[박정식의 국내 주식시황] AI 투자에 돈줄 막히나…엔스케일 공사 중단에 코스피 '긴장'",
+      "source": "뉴스퀘스트",
+      "pub_date": "2026-12-11T08:12:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWnhGMUplMXFQNG43WnFWbWpJcDEwT1hQYmVMUE81Q1NYeTc2N180MlZpWkFsT1k5WXIxQUZiaHpIQ0Nqcm5sWlBIMkVoVVVNT3Nsd2xNNTZGWEh6SnJ0Y2FqTUNCbS10RWhybkFucw?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -550,13 +559,6 @@
       "pub_date": "2026-12-04T02:05:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQam5TNDVMYnZKMFd6eUd1SUowRmdObHpTZDdDek5LMDJVQ2ptYkxhSWZReXRrZEFERmdiNk9WQktiYlVKYnRmSVVRbHMwUHVFTXo5WGxEU3F0c1E3NkY0Slg0VlFNVUZLTlVXYW9XYzlIajJFNGVOSV93b2pZRzJOejhoWjh5S0R0clcybVEyY3gtcXowVmQ1Mmh4UGRNdjQ?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "2년 뒤 183% 상승 가능한 반도체 주식, 저는 매수했습니다.",
-      "source": "네이버 프리미엄콘텐츠",
-      "pub_date": "2026-12-03T22:24:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPal92UXNsRi1JTmpMZUVlNlVMajNILUhhZjc1M2Z0VWp0NDFBVlpSOUhqU1g0dmZzMGY3ZERGUTl3YkZIdS11d0k1VURwMlMyTGh5aUVvcE1JMDVKNzRfeG5fUGFFVUZqTDN3U0U2ckVzT1B0OG5qLXlkb2VsU2llbHpybUVNSUJlQnhR?oc=5",
-      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
