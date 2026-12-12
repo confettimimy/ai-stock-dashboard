@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 09:03",
-  "updated_at_iso": "2026-12-12T09:03:35.538008+09:00",
+  "updated_at": "2026-12-12 16:02",
+  "updated_at_iso": "2026-12-12T16:02:47.453959+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -491,6 +491,13 @@
   ],
   "news": [
     {
+      "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+      "source": "TheStreet",
+      "pub_date": "2026-12-12T10:33:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXzBiQXp3MFJWWlB2MHJBQnJyRk1DTFJmQ3NzSzdqVUhwSV9tUUtlbU9KcjBZME5NVHZvcC03dTVxRVY?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
       "title": "[미국주식 분석] 브로드컴 AI반도체 매출 245% 급증, 폭락장 속 주가 선방… 버블 온도는 '경계'",
       "source": "CEO Economy",
       "pub_date": "2026-12-12T00:09:40+09:00",
@@ -551,13 +558,6 @@
       "source": "한국경제",
       "pub_date": "2026-12-10T07:47:31+09:00",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "80% 상승 가능한 반도체 주식, SK하이닉스, 삼성전자 투자자도 꼭 보세요.",
-      "source": "네이버 프리미엄콘텐츠",
-      "pub_date": "2026-12-09T17:19:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXM0dGRyZjVTT3FwTklIQkFzXzJjUlVjYk1OaWFxWnp3VWRxclZ4QnhNc3ZQaWdkMEdnWXh2TE1hV0RhNmpRMEhxcXJONGhpLWNlTXFwb2duWXdZaU5sRjhERl9oaDA4NFpyT0NlTEJqeHM5UnBHMHdsLUVCQUpfWExmTmhlV3c5M0ZJ?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
