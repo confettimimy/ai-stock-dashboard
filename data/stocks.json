@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 16:02",
-  "updated_at_iso": "2026-12-12T16:02:47.453959+09:00",
+  "updated_at": "2026-12-13 09:06",
+  "updated_at_iso": "2026-12-13T09:06:11.441052+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -491,6 +491,13 @@
   ],
   "news": [
     {
+      "title": "반도체 수출 243% 늘었는데 주가는 7% 하락…'AI 데이터센터 자금난'이 코스피 끌어내렸다",
+      "source": "ISSUE ON (이슈온)",
+      "pub_date": "2026-12-12T14:48:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByUXgzazVHVmppVEFaSXlRamUtcTZyMWp1M0xTbEVZb24zODVYNHAxcGpFT3VFRjlKVTM3RUoySVNoWUIyTUNVZ2xHN0N5M1dNWVpCb0NpYkVURExweEZmT25wbWhEY3FMdThV?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
       "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
       "source": "TheStreet",
       "pub_date": "2026-12-12T10:33:00+09:00",
@@ -552,13 +559,6 @@
       "pub_date": "2026-12-10T08:30:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTEzeEcxU2pOWXNmTVVRWXhRT3otLUJaNzF5d1NWYm1UTk5BVHFFekJoVVR4TzZFZDg2NExIZHFzRWxkc3FQSmJCNl9QbF9NdDVZVXlkbEFHdXdEaHNPZTNROTlNWEdkX0dZcXhleVA2b2E4c1RWSVZVdC1oZ0lsWHNMTmpTRmJ4c1dsSFdmbFNXUlNJS2JodlRYUTR2S0g1YzdFTHVlYXRTQ3lUb1VDb3FoeTE?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
-      "source": "한국경제",
-      "pub_date": "2026-12-10T07:47:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
-      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
