@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 16:06",
-  "updated_at_iso": "2026-12-13T16:06:53.202569+09:00",
+  "updated_at": "2026-12-14 09:06",
+  "updated_at_iso": "2026-12-14T09:06:25.990299+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -415,9 +415,6 @@
       "change": -103000.0,
       "change_pct": -8.12,
       "spark": [
-        1277000.0,
-        1254000.0,
-        1216000.0,
         1120000.0,
         1098000.0,
         1144000.0,
@@ -440,10 +437,10 @@
         1165000.0
       ],
       "market_time": "2026-12-11 15:30",
-      "day_high": 1198000.0,
-      "day_low": 1163000.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 2987000.0,
-      "week52_low": 525000.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -457,9 +454,6 @@
       "change": -11000.0,
       "change_pct": -5.89,
       "spark": [
-        206000.0,
-        208000.0,
-        206000.0,
         196800.0,
         190300.0,
         194700.0,
@@ -482,10 +476,10 @@
         175900.0
       ],
       "market_time": "2026-12-11 15:30",
-      "day_high": 179300.0,
-      "day_low": 175900.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 374500.0,
-      "week52_low": 102700.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -503,6 +497,13 @@
       "pub_date": "2026-12-12T10:33:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXzBiQXp3MFJWWlB2MHJBQnJyRk1DTFJmQ3NzSzdqVUhwSV9tUUtlbU9KcjBZME5NVHZvcC03dTVxRVY?oc=5",
       "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "[미국주식 분석] 반도체지수 하루 만에 4.24% 반등했지만… 'AI 버블' 경계감은 여전",
+      "source": "CEO Economy",
+      "pub_date": "2026-12-12T07:03:29+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xNjJFNW1wUUZNdTlHNmVuOVZYMk9SVExTbjBlbHV0bG9raWZ5WWJ1Zlg5SFNYelpQRXFXcU5aUmlQaDltYWZ0cVU4eTQwV1cwYWEtMFZyLTdiWlBsZWhsaEppU0VxQQ?oc=5",
+      "query": "AI 반도체 주식"
     },
     {
       "title": "[미국주식 분석] 브로드컴 AI반도체 매출 245% 급증, 폭락장 속 주가 선방… 버블 온도는 '경계'",
@@ -540,25 +541,18 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "[모닝 경제 브리핑] 매파 연준·엔스케일 쇼크·엔비디아 악재 삼중고… 뉴욕증시 3%대 급락, AI·반도체 ‘패닉 셀’",
-      "source": "프리진경제",
-      "pub_date": "2026-12-11T08:33:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jV3JZdjg2dW14SEFYYmRQNzJTN2o3N2NwczYwdE03ZHMxVEg4ZVlvTVUzakZTZjk1QU9GNC1ReFZxaUZETVJnZ01qMWM5czNaeThQWjJadVVMRmRqcW9aTUJDU0E4X3JoaWpFRw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "[박정식의 국내 주식시황] AI 투자에 돈줄 막히나…엔스케일 공사 중단에 코스피 '긴장'",
-      "source": "뉴스퀘스트",
-      "pub_date": "2026-12-11T08:12:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWnhGMUplMXFQNG43WnFWbWpJcDEwT1hQYmVMUE81Q1NYeTc2N180MlZpWkFsT1k5WXIxQUZiaHpIQ0Nqcm5sWlBIMkVoVVVNT3Nsd2xNNTZGWEh6SnJ0Y2FqTUNCbS10RWhybkFucw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
       "title": "Why I’m Buying the Dip: 3 US Stocks That Are Down More Than 22% but Are 2030 Winners",
       "source": "The Smart Investor",
       "pub_date": "2026-12-10T08:30:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTEzeEcxU2pOWXNmTVVRWXhRT3otLUJaNzF5d1NWYm1UTk5BVHFFekJoVVR4TzZFZDg2NExIZHFzRWxkc3FQSmJCNl9QbF9NdDVZVXlkbEFHdXdEaHNPZTNROTlNWEdkX0dZcXhleVA2b2E4c1RWSVZVdC1oZ0lsWHNMTmpTRmJ4c1dsSFdmbFNXUlNJS2JodlRYUTR2S0g1YzdFTHVlYXRTQ3lUb1VDb3FoeTE?oc=5",
       "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
+      "source": "한국경제",
+      "pub_date": "2026-12-10T07:47:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
+      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
