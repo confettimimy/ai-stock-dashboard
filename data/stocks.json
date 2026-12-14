@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 09:06",
-  "updated_at_iso": "2026-12-14T09:06:25.990299+09:00",
+  "updated_at": "2026-12-14 16:08",
+  "updated_at_iso": "2026-12-14T16:08:10.172899+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1165000.0,
-      "prev_close": 1268000.0,
-      "change": -103000.0,
-      "change_pct": -8.12,
+      "price": 1191000.0,
+      "prev_close": 1165000.0,
+      "change": 26000.0,
+      "change_pct": 2.23,
       "spark": [
         1120000.0,
         1098000.0,
@@ -434,13 +434,14 @@
         1270000.0,
         1229000.0,
         1268000.0,
-        1165000.0
+        1165000.0,
+        1191000.0
       ],
-      "market_time": "2026-12-11 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-14 15:30",
+      "day_high": 1223000.0,
+      "day_low": 1185000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -449,10 +450,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 175900.0,
-      "prev_close": 186900.0,
-      "change": -11000.0,
-      "change_pct": -5.89,
+      "price": 175500.0,
+      "prev_close": 175900.0,
+      "change": -400.0,
+      "change_pct": -0.23,
       "spark": [
         196800.0,
         190300.0,
@@ -473,24 +474,18 @@
         187000.0,
         182400.0,
         186900.0,
-        175900.0
+        175900.0,
+        175500.0
       ],
-      "market_time": "2026-12-11 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-14 15:30",
+      "day_high": 180300.0,
+      "day_low": 174800.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
-    {
-      "title": "반도체 수출 243% 늘었는데 주가는 7% 하락…'AI 데이터센터 자금난'이 코스피 끌어내렸다",
-      "source": "ISSUE ON (이슈온)",
-      "pub_date": "2026-12-12T14:48:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByUXgzazVHVmppVEFaSXlRamUtcTZyMWp1M0xTbEVZb24zODVYNHAxcGpFT3VFRjlKVTM3RUoySVNoWUIyTUNVZ2xHN0N5M1dNWVpCb0NpYkVURExweEZmT25wbWhEY3FMdThV?oc=5",
-      "query": "AI 반도체 주식"
-    },
     {
       "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
       "source": "TheStreet",
@@ -531,6 +526,13 @@
       "source": "CEO Economy",
       "pub_date": "2026-12-11T21:09:34+09:00",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hUnhNZ1d4LUJnU1VlcFFSaWFYMnZVekJNY2lVaE1CUktBWnFxdk9PaU1YQlMtVXlWb0k4aElJazJvbzh1YmVWeElKNWNFVUlhMWxBZUV2NnAzN3ZXNUZEZ2ZPZWdzZw?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "저는 이미 매수했습니다. 폭락장에 월가가 찍은 반도체 5종목",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_date": "2026-12-11T20:53:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnEweDBXeUVKOWg0SWEydGFoVVVaQTJoQWxNTkM1cFdmZTNMRF9YaGVSd1RWOVJEamFTRlRoVWNEb1VYUmU2bUJaeU44NVZHUVpMNkptcGZiZktwaU1TbEp2MnFITlpaYkZBWXNkSVVxaEZvNzlwY0dtMmJ6akd4VGxHSlcxbU9wX1Ew?oc=5",
       "query": "AI 반도체 주식"
     },
     {
