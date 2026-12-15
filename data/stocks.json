@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 09:11",
-  "updated_at_iso": "2026-12-15T09:11:10.508411+09:00",
+  "updated_at": "2026-12-15 16:06",
+  "updated_at_iso": "2026-12-15T16:06:13.710050+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -400,10 +400,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1191000.0,
-      "prev_close": 1165000.0,
-      "change": 26000.0,
-      "change_pct": 2.23,
+      "price": 1155000.0,
+      "prev_close": 1191000.0,
+      "change": -36000.0,
+      "change_pct": -3.02,
       "spark": [
         1120000.0,
         1098000.0,
@@ -425,13 +425,14 @@
         1229000.0,
         1268000.0,
         1165000.0,
-        1191000.0
+        1191000.0,
+        1155000.0
       ],
-      "market_time": "2026-12-14 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-15 15:30",
+      "day_high": 1187000.0,
+      "day_low": 1115000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 525000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -440,10 +441,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 175500.0,
-      "prev_close": 175900.0,
-      "change": -400.0,
-      "change_pct": -0.23,
+      "price": 171700.0,
+      "prev_close": 175500.0,
+      "change": -3800.0,
+      "change_pct": -2.17,
       "spark": [
         196800.0,
         190300.0,
@@ -465,17 +466,25 @@
         182400.0,
         186900.0,
         175900.0,
-        175500.0
+        175500.0,
+        171700.0
       ],
-      "market_time": "2026-12-14 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-15 15:30",
+      "day_high": 176400.0,
+      "day_low": 169400.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 102700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "Best AI stocks to watch in 2026",
+      "source": "IG",
+      "pub_date": "2026-12-12T15:11:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fV05hMnBBMWI3TEJnWjFORktlakhEaDZqY0F3Zk9QOFctd3lkTmYtd2NnQnFpVzNpbGEtTmt4ZnpqYkZ5QUgwa1FwOVJWQmd3MzRyNk9xNEZMR1V0ZDQybGRwY3F1ejdS?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
       "source": "TheStreet",
@@ -519,13 +528,6 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "Nvidia, Palantir and Meta fall more than 22% as AI spending draws scrutiny",
-      "source": "JournalArta",
-      "pub_date": "2026-12-11T20:30:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUdObDlXRnRzdlJQUjRvWFpPUHBQNmp0STJ5X2Jpc0xkaWcyQkNTQXRGcGVzQ2hBQjJReEs1X2FhMWM0bGNxR1ozdEtTMWFSdGd3emhBd2xKd3B4ZEdQdF95MGF2M2xDWVR3SGduNVR1Nk8wSzdQdHVoQ0ZPbmZfaVFGZExqRTB2WmRWb1VhZF9OWnRneVFKbHQ3OUZMQnhtMkZEdl9EcVIwbjU1dEpsWg?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
       "title": "\"주가 안정 총력\" 한미반도체, 자기주식 200억 취득 추진",
       "source": "파이낸셜뉴스",
       "pub_date": "2026-12-11T13:05:59+09:00",
@@ -533,18 +535,18 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "Why I’m Buying the Dip: 3 US Stocks That Are Down More Than 22% but Are 2030 Winners",
-      "source": "The Smart Investor",
-      "pub_date": "2026-12-10T08:30:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTEzeEcxU2pOWXNmTVVRWXhRT3otLUJaNzF5d1NWYm1UTk5BVHFFekJoVVR4TzZFZDg2NExIZHFzRWxkc3FQSmJCNl9QbF9NdDVZVXlkbEFHdXdEaHNPZTNROTlNWEdkX0dZcXhleVA2b2E4c1RWSVZVdC1oZ0lsWHNMTmpTRmJ4c1dsSFdmbFNXUlNJS2JodlRYUTR2S0g1YzdFTHVlYXRTQ3lUb1VDb3FoeTE?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
       "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
       "source": "한국경제",
       "pub_date": "2026-12-10T07:47:31+09:00",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
       "query": "AI 반도체 주식"
+    },
+    {
+      "title": "Michael Burry Picks Microsoft Over Nvidia, Palantir: AI ETFs In Focus - iShares PHLX SOX Semiconductor Se",
+      "source": "Benzinga",
+      "pub_date": "2026-12-08T04:03:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTE9ncFJwRmNydHBqRWtGUXVqWUVaM182Vktqd3p5VkRUSWRJaDU2b2JBbmV2UHNGNktHZ2ZYM1oyc3RnZ0NJTllNS0JTNld3SE9CV08wX2JrU0VPbGZkd3FCdl84V25OX09LeEgtUS1IeDktTkVqQlZxTFlIMDVpMElCUUxMcENtOTR6ZVJtRnByS0VveE1Yam9aR29KZmhLblozUW5BT184MFZ3eG5XaUNlYjJuX1dqbGxXR0I3dWhZLVNFLXNjZjNCR1pNdmVFNWNudmtZWGdlQQ?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
     }
   ],
   "news_count": 10,
