@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 16:06",
-  "updated_at_iso": "2026-12-19T16:06:23.418490+09:00",
+  "updated_at": "2026-12-20 09:05",
+  "updated_at_iso": "2026-12-20T09:05:24.102957+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -361,7 +361,7 @@
       "day_high": 357.78,
       "day_low": 348.317,
       "week52_high": 487.47,
-      "week52_low": 286.38,
+      "week52_low": 291.21,
       "yahoo_url": "https://finance.yahoo.com/quote/TSM"
     },
     {
@@ -443,7 +443,7 @@
       "day_high": 1267000.0,
       "day_low": 1194000.0,
       "week52_high": 2987000.0,
-      "week52_low": 547000.0,
+      "week52_low": 567000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -485,11 +485,32 @@
       "day_high": 180900.0,
       "day_low": 175900.0,
       "week52_high": 374500.0,
-      "week52_low": 106200.0,
+      "week52_low": 109300.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-20T04:00:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmtPVjdPQ1FTMWc2WENqMnFfUVE4TGJxUUwxd1NtTVRlTWIwOU5MbmJkTDFMbEd2cy1mLTJVVWE3OTZqUXlGVmNyaXowT0s1dU93c2k2UGVaTGdwZHRJQmZRTk9oMzdCWDh6X01zZk16NFRUY25aT0VpSWlUdnl1YVZYdC1Pc0FXQ3lQallNMEdwYXJsaXNFUTNOby1oZw?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Nvidia Stock Shock Puts IBM And Palantir In The AI Spotlight",
+      "source": "Simply Wall St",
+      "pub_date": "2026-12-20T00:09:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZsZzg0TUloRE1uZ2QzcXdEMVY4d3NqLW84c1NhaFl5Y2R1NVItaDcwQnhtWXBDQjNPODdoOXE3NUx0YlFwNE00ZHRXM0J1QnNsbm94LTZtcEJGN2V4c29oUk93blJKUWFEX3BfR1FpY3dsYnRXMVlRTjhuZTNnUFdpR2ZZeERtN1llcWFmRjhKVEJrT2RCX3lpVzhVMDJsRGQ4M1dnc0V1SjBrUXRiLUU5c2tKTktKcURDR0JGYVZEY3hlZlJuTlpRTdIB0AFBVV95cUxNYTFwM2dHY1R0QWt0MkxHdFJ4RjgzbDNxVnA4a09NTWxHc1BZT1o0MnB1Z2VjUUJYVVd5bVVzakhwSWpfTjVvVUI1a1Y3c0pxX1dSVDNwLU8wRlpsdTFJUno4VkJYNTEzeDNDREc2VEZETGd3ZjVnQUtZN29QdFdYWnZYVTVqMUZPTlRGNEJFV0JVMzVaLUY3d0FLOG1ydjB5bHJkTUtjcTJVdkFGbHJCNklOeEpKYncxT3ZVZnRfRkZidFoydDd1b2JrS1JxZk5Y?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
+      "source": "The Motley Fool",
+      "pub_date": "2026-12-19T18:57:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGFoSFdLSXF5N3B1MDNadFhRWXhmVWRYYU9IckdXV1c4c3FBSDFaTGRIem9UeUt4QWg5RTZyOHlWYmJGbEZzbHMtTzdRTndnRWlUQXI2a0VDX3ZkVzZjNmhPQnl6V0Q0WTdnMDRRdEVoc0tCOFhOWHV5ckw3XzV0X3JUSURjNlJqcklFSmtkVEVoQWpERDJJb2RlVHFqRnVD?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "Tech Futures Fall On Micron; Five AI Stocks In Buy Areas",
       "source": "Investor's Business Daily",
@@ -519,13 +540,6 @@
       "query": "AI stocks NVIDIA Palantir"
     },
     {
-      "title": "Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-      "source": "AOL.com",
-      "pub_date": "2026-12-17T23:47:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMnUxUUFSQWZoeWs2WXUwb08yWDhNVnhHeFh1V2tSOERtTnduTUptMTFxdWNPYV83N2J6cmR2TThsWk8tNEJfQnoyNmlSQ04xNUFEeGQza3hkTmd0eXZ2SG1SRnQ1S2Y2UlFYZk5LMFp4QjFycVB5YzZnaG02bTJkT0xkQ0NHZw?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
       "title": "Michael Burry Calls Palantir 'a Bubble Stock With a Cult Following' and Is Betting Against It. Shares Have Climbed 44% in Six Months",
       "source": "24/7 Wall St.",
       "pub_date": "2026-12-17T23:47:00+09:00",
@@ -545,20 +559,6 @@
       "pub_date": "2026-12-16T09:49:30+09:00",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkVzejVFRVo0WmVOZ0lpNWc1VW9WTURDNFNqZFRsZnJhV3Q0bkdmRHJvVnFnRnNIUHZKbGgxTFR4NHQ2bk9IVmtGcTA3VXVqeDJvN2l2ZENMbVdCNjJySmR0VUUxV2ZRQnVwZG9QR0ZUS2RlbkRFU3ZNeGJseXB3b0J6MW8?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid",
-      "source": "The Globe and Mail",
-      "pub_date": "2026-12-16T08:31:35+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdENvNk51eTF4elVRa2JnMHl4Z3JIOUVqYzFodGIyRWVNWFFZTHVucGFpZ3FSSWo3WDBTUDBCWm5oMHRldzZmeDNaempkU0Q5eWEyRUtlRmpNSXh4aGZhaWRoNVhISGE5NGZUQ1kyY2JGVnJ6SV9ibTM0cVdfVjFqWXd1QXlsT2cxLTAwQ09vZ3RPenp3dTVJY1hrbHNQZkJiX3QtX3h3UjUyZVEtLWdha3JqRTI5cVdidjRNejg0Rm1hc1Nab2RtZG1YdzdIOEw5OGhPOVVMSQ?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "AI 주식이 다시 급락한 이유, 수요가 아니라 자금 조달이었다",
-      "source": "네이버 프리미엄콘텐츠",
-      "pub_date": "2026-12-15T20:58:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmVGUFowaTZvU2NLQTl2aW9zT25kcEwzOGhsYVVhN1k1V0xleUtURGhpUXVJVjhPOTRGdmI2bkItWFRjOEVWSTdiYUZvR0RfeTdtWk02T3dRbFRzRXJISzJ0V0xweUFIaHFjb3NSR1FrSG9TT3pJQ3RLclMydTZPWlV2d2xiX1ZIUERJcV9IN3g1dw?oc=5",
-      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
