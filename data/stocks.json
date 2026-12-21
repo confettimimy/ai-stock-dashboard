@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 09:04",
-  "updated_at_iso": "2026-12-21T09:04:01.879684+09:00",
+  "updated_at": "2026-12-21 16:03",
+  "updated_at_iso": "2026-12-21T16:03:22.280084+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1225000.0,
-      "prev_close": 1224000.0,
-      "change": 1000.0,
-      "change_pct": 0.08,
+      "price": 1247000.0,
+      "prev_close": 1225000.0,
+      "change": 22000.0,
+      "change_pct": 1.8,
       "spark": [
         1085000.0,
         1158000.0,
@@ -434,13 +434,14 @@
         1155000.0,
         1176000.0,
         1224000.0,
-        1225000.0
+        1225000.0,
+        1247000.0
       ],
-      "market_time": "2026-12-18 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-21 15:30",
+      "day_high": 1260000.0,
+      "day_low": 1202000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 567000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -449,10 +450,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 178100.0,
-      "prev_close": 179000.0,
-      "change": -900.0,
-      "change_pct": -0.5,
+      "price": 185600.0,
+      "prev_close": 178100.0,
+      "change": 7500.0,
+      "change_pct": 4.21,
       "spark": [
         177500.0,
         189400.0,
@@ -473,13 +474,14 @@
         171700.0,
         174000.0,
         179000.0,
-        178100.0
+        178100.0,
+        185600.0
       ],
-      "market_time": "2026-12-18 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-21 15:30",
+      "day_high": 187200.0,
+      "day_low": 177300.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 109300.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -534,13 +536,6 @@
       "query": "AI stocks NVIDIA Palantir"
     },
     {
-      "title": "Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-      "source": "AOL.com",
-      "pub_date": "2026-12-17T23:47:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMnUxUUFSQWZoeWs2WXUwb08yWDhNVnhHeFh1V2tSOERtTnduTUptMTFxdWNPYV83N2J6cmR2TThsWk8tNEJfQnoyNmlSQ04xNUFEeGQza3hkTmd0eXZ2SG1SRnQ1S2Y2UlFYZk5LMFp4QjFycVB5YzZnaG02bTJkT0xkQ0NHZw?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
       "title": "Michael Burry Calls Palantir 'a Bubble Stock With a Cult Following' and Is Betting Against It. Shares Have Climbed 44% in Six Months",
       "source": "24/7 Wall St.",
       "pub_date": "2026-12-17T23:47:00+09:00",
@@ -553,6 +548,13 @@
       "pub_date": "2026-12-17T12:39:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQel83dEh0SmVDaEd3V1NJdF96aWF2ZzAxekNFZjZEZHdJaFMzNHN0TTZ1VWF0TmRQaEpUN0VQczlsQ3VaVFdBVzZxSTFFbkhJYU5qYWtRY0h2UWxzVlh3WHk4amFHUjYyeThXb3h2YVcwMV84b3VfWkRGUTNVT3l3OUp1VQ?oc=5",
       "query": "AI 반도체 주식"
+    },
+    {
+      "title": "NVDA, PLTR: Cathie Wood’s ARK Invest Sells $51M+ of Nvidia and Palantir Shares; Buys Crypto Stocks",
+      "source": "TipRanks",
+      "pub_date": "2026-12-17T00:14:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVczcE1xcU45U2ROb3liLWFROEd5WHo0a3hncHZNaERCT3FkMGVKWjlMUk9DcjFZZGpELS1ObGRIQnFCTUtEWmJhaVphNktjbEM2OEhHV2JjNnFmOTk5SzBZbWh2S1ZZcEhmUGFEOE5JR2hNS2RUZEY2NjNlMlJCVTJZTnVQYkZMaWdSbzAwT0xrNTl5S3VfSmMxeGV5NnVGMllBSF9hVnNzQkktZ1dzaHEyX080X1hRaXJXNi1qSQ?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
     }
   ],
   "news_count": 10,
