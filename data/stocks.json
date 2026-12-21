@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 16:04",
-  "updated_at_iso": "2026-12-20T16:04:37.179626+09:00",
+  "updated_at": "2026-12-21 09:04",
+  "updated_at_iso": "2026-12-21T09:04:01.879684+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -415,9 +415,6 @@
       "change": 1000.0,
       "change_pct": 0.08,
       "spark": [
-        1144000.0,
-        1183000.0,
-        1113000.0,
         1085000.0,
         1158000.0,
         1030000.0,
@@ -440,10 +437,10 @@
         1225000.0
       ],
       "market_time": "2026-12-18 15:30",
-      "day_high": 1267000.0,
-      "day_low": 1194000.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 2987000.0,
-      "week52_low": 567000.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -457,9 +454,6 @@
       "change": -900.0,
       "change_pct": -0.5,
       "spark": [
-        194700.0,
-        196900.0,
-        183100.0,
         177500.0,
         189400.0,
         170700.0,
@@ -482,10 +476,10 @@
         178100.0
       ],
       "market_time": "2026-12-18 15:30",
-      "day_high": 180900.0,
-      "day_low": 175900.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 374500.0,
-      "week52_low": 109300.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -506,9 +500,9 @@
     },
     {
       "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-      "source": "The Motley Fool",
-      "pub_date": "2026-12-19T18:57:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGFoSFdLSXF5N3B1MDNadFhRWXhmVWRYYU9IckdXV1c4c3FBSDFaTGRIem9UeUt4QWg5RTZyOHlWYmJGbEZzbHMtTzdRTndnRWlUQXI2a0VDX3ZkVzZjNmhPQnl6V0Q0WTdnMDRRdEVoc0tCOFhOWHV5ckw3XzV0X3JUSURjNlJqcklFSmtkVEVoQWpERDJJb2RlVHFqRnVD?oc=5",
+      "source": "Nasdaq",
+      "pub_date": "2026-12-19T19:17:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXJaMlVNUU9vWmxMaUVOTDdaUGl2NnN5dHhIRnVwejE2STV1SUMwRGhkaDZ4aUR3WnU2Z21xSFJCM0EydHdDYWM4SnNEMnpIdVVzUkQzVEtqSi0xTjhjNXpsbi1uSFZpUGFCbHQ0bDZ5S0FIOExzUDFqc0lSTGgybl94TGtXMzdaWE1JSDdqNl9kSjhheElHNndfV0JfLVlKaTJ4VWMtbFFsTHFNUmRmQThpWnI3ZDNKM2gzU3dR?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -540,6 +534,13 @@
       "query": "AI stocks NVIDIA Palantir"
     },
     {
+      "title": "Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months",
+      "source": "AOL.com",
+      "pub_date": "2026-12-17T23:47:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMnUxUUFSQWZoeWs2WXUwb08yWDhNVnhHeFh1V2tSOERtTnduTUptMTFxdWNPYV83N2J6cmR2TThsWk8tNEJfQnoyNmlSQ04xNUFEeGQza3hkTmd0eXZ2SG1SRnQ1S2Y2UlFYZk5LMFp4QjFycVB5YzZnaG02bTJkT0xkQ0NHZw?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
       "title": "Michael Burry Calls Palantir 'a Bubble Stock With a Cult Following' and Is Betting Against It. Shares Have Climbed 44% in Six Months",
       "source": "24/7 Wall St.",
       "pub_date": "2026-12-17T23:47:00+09:00",
@@ -547,18 +548,11 @@
       "query": "AI stocks NVIDIA Palantir"
     },
     {
-      "title": "NVDA, PLTR: Cathie Wood’s ARK Invest Sells $51M+ of Nvidia and Palantir Shares; Buys Crypto Stocks",
-      "source": "TipRanks",
-      "pub_date": "2026-12-17T00:14:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVczcE1xcU45U2ROb3liLWFROEd5WHo0a3hncHZNaERCT3FkMGVKWjlMUk9DcjFZZGpELS1ObGRIQnFCTUtEWmJhaVphNktjbEM2OEhHV2JjNnFmOTk5SzBZbWh2S1ZZcEhmUGFEOE5JR2hNS2RUZEY2NjNlMlJCVTJZTnVQYkZMaWdSbzAwT0xrNTl5S3VfSmMxeGV5NnVGMllBSF9hVnNzQkktZ1dzaHEyX080X1hRaXJXNi1qSQ?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "An analysis recommends TSMC as an AI stock to b...",
-      "source": "Pluang",
-      "pub_date": "2026-12-16T09:49:30+09:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkVzejVFRVo0WmVOZ0lpNWc1VW9WTURDNFNqZFRsZnJhV3Q0bkdmRHJvVnFnRnNIUHZKbGgxTFR4NHQ2bk9IVmtGcTA3VXVqeDJvN2l2ZENMbVdCNjJySmR0VUUxV2ZRQnVwZG9QR0ZUS2RlbkRFU3ZNeGJseXB3b0J6MW8?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
+      "title": "마이크론, 애플과 85억 달러 계약! 필라델피아 반도체 지수 급등과 삼성전자·SK하이닉스 주가 전망",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_date": "2026-12-17T12:39:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQel83dEh0SmVDaEd3V1NJdF96aWF2ZzAxekNFZjZEZHdJaFMzNHN0TTZ1VWF0TmRQaEpUN0VQczlsQ3VaVFdBVzZxSTFFbkhJYU5qYWtRY0h2UWxzVlh3WHk4amFHUjYyeThXb3h2YVcwMV84b3VfWkRGUTNVT3l3OUp1VQ?oc=5",
+      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
