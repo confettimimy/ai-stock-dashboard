@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 09:05",
-  "updated_at_iso": "2026-12-22T09:05:30.678088+09:00",
+  "updated_at": "2026-12-22 16:04",
+  "updated_at_iso": "2026-12-22T16:04:05.071482+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -388,7 +388,7 @@
         677.99
       ],
       "market_time": "2026-12-22 06:00",
-      "day_high": 681.6039,
+      "day_high": 681.604,
       "day_low": 672.93,
       "week52_high": 762.86,
       "week52_low": 555.6,
@@ -400,10 +400,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1247000.0,
-      "prev_close": 1225000.0,
-      "change": 22000.0,
-      "change_pct": 1.8,
+      "price": 1182000.0,
+      "prev_close": 1247000.0,
+      "change": -65000.0,
+      "change_pct": -5.21,
       "spark": [
         1085000.0,
         1158000.0,
@@ -425,13 +425,14 @@
         1176000.0,
         1224000.0,
         1225000.0,
-        1247000.0
+        1247000.0,
+        1182000.0
       ],
-      "market_time": "2026-12-21 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-22 15:30",
+      "day_high": 1242000.0,
+      "day_low": 1170000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 567000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -440,10 +441,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 185600.0,
-      "prev_close": 178100.0,
-      "change": 7500.0,
-      "change_pct": 4.21,
+      "price": 178900.0,
+      "prev_close": 185600.0,
+      "change": -6700.0,
+      "change_pct": -3.61,
       "spark": [
         177500.0,
         189400.0,
@@ -465,17 +466,25 @@
         174000.0,
         179000.0,
         178100.0,
-        185600.0
+        185600.0,
+        178900.0
       ],
-      "market_time": "2026-12-21 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-22 15:30",
+      "day_high": 185600.0,
+      "day_low": 178000.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 109300.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "Burry Liquidates Nvidia Stake Within Five Days, Then Shorts Palantir Again, Calling Valuation \"Ridiculous\"",
+      "source": "BigGo Finance",
+      "pub_date": "2026-12-22T09:25:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbWs1Mk1LN0tacmVTNkN4VU9PVU44cjg0eVdSWXpSRmFPcnRGd0xkZ2ZUY0V4Mlh1OE1fbE4wQ2xUZ01NWTVNNktVR01SRXc3MFRGaFk1SUd3d3J6eDFJR0dLTHNFVWZES0lKTk9xT3hNSHBTT0E?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?",
       "source": "24/7 Wall St.",
@@ -537,13 +546,6 @@
       "source": "24/7 Wall St.",
       "pub_date": "2026-12-17T23:47:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT2I4czFhVEd0T1lTN0g1NHpKZ0c0WVJQakp2dE5RMUwxQ2huSDVNNThBLUN6eDE0eHhyUzlQZUtFQTZsaG1iQmowS0NLT0ZCS1cxWG84SVdNcDF2WkhONFpwcFUxU0ZpZ1l6VjBZWnliNUJmVlNYcFRCZ3dvNkVhTXNrLXJwbk5GZTRJdVo3cnVhSHoyVWN3Mm81cU4tcjFJeFZ6VWN2c09fZlM3eFBHRTFSOG95SGxNcUR3aVhqUUFZblFhb3IzYWo3NnpGUzJlS2ZTa2t4UlFxdDhlQWtVdkRKMjlPbVp1V2lGMUhpSmRyV3FWNnhUekZCcUhTVE5CQ2c?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid",
-      "source": "The Globe and Mail",
-      "pub_date": "2026-12-16T08:47:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYVF5b0xLMngxREpXbGFPZGgzZF9RY0ZFQWd1V2xDVFFIbXphWFNQNnU1XzZEMTVzLUZraXFlTWJaZGEtMzdZaVRhU3ZsUmhwaUZYejM1ZlNHY3J1aEY2UWpYOUtBYl9RcVp3QTh6UV9MMFhmMmJ0RHFTVVJHQzAyb3c3eGdvVFhaZnQ1aFVTVy1hbGhQRTZuTzN4NlhKVnlSbFNUbWpwM1Z0LTJWbU9mOTRzTlRkZGdkeXM0eGFUbWdHT0ozYlJTNjF1RjR1bzFnOTNOdw?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     }
   ],
