@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 09:02",
-  "updated_at_iso": "2026-12-23T09:02:23.611849+09:00",
+  "updated_at": "2026-12-23 16:02",
+  "updated_at_iso": "2026-12-23T16:02:15.045214+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -34,8 +34,7 @@
         123.28,
         137.77,
         141.22,
-        141.44,
-        134.93
+        141.44
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 136.45,
@@ -74,8 +73,7 @@
         422.29,
         439.2,
         452.15,
-        458.76,
-        458.91
+        458.76
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 462.65,
@@ -114,8 +112,7 @@
         266.0,
         279.92,
         282.49,
-        290.16,
-        289.92
+        290.16
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 290.17,
@@ -154,8 +151,7 @@
         677.91,
         703.8,
         712.46,
-        722.49,
-        732.04
+        722.49
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 735.859,
@@ -194,8 +190,7 @@
         250.29,
         259.43,
         264.38,
-        269.62,
-        272.83
+        269.62
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 273.0,
@@ -234,8 +229,7 @@
         182.96,
         194.8,
         204.26,
-        207.04,
-        205.75
+        207.04
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 206.24,
@@ -274,8 +268,7 @@
         454.45,
         507.18,
         512.84,
-        504.94,
-        475.64
+        504.94
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 479.75,
@@ -314,8 +307,7 @@
         360.68,
         389.05,
         391.05,
-        399.79,
-        388.94
+        399.79
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 389.63,
@@ -354,8 +346,7 @@
         333.4,
         357.07,
         355.06,
-        358.04,
-        347.09
+        358.04
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 347.18,
@@ -394,8 +385,7 @@
         638.94,
         667.39,
         677.9,
-        677.99,
-        669.19
+        677.99
       ],
       "market_time": "2026-12-23 06:00",
       "day_high": 670.27,
@@ -410,10 +400,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1182000.0,
-      "prev_close": 1247000.0,
-      "change": -65000.0,
-      "change_pct": -5.21,
+      "price": 1177000.0,
+      "prev_close": 1182000.0,
+      "change": -5000.0,
+      "change_pct": -0.42,
       "spark": [
         1085000.0,
         1158000.0,
@@ -436,13 +426,14 @@
         1224000.0,
         1225000.0,
         1247000.0,
-        1182000.0
+        1182000.0,
+        1177000.0
       ],
-      "market_time": "2026-12-22 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-23 15:30",
+      "day_high": 1215000.0,
+      "day_low": 1172000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 581000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -451,10 +442,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 178900.0,
-      "prev_close": 185600.0,
-      "change": -6700.0,
-      "change_pct": -3.61,
+      "price": 180800.0,
+      "prev_close": 178900.0,
+      "change": 1900.0,
+      "change_pct": 1.06,
       "spark": [
         177500.0,
         189400.0,
@@ -477,17 +468,46 @@
         179000.0,
         178100.0,
         185600.0,
-        178900.0
+        178900.0,
+        180800.0
       ],
-      "market_time": "2026-12-22 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-23 15:30",
+      "day_high": 185700.0,
+      "day_low": 179100.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 110400.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "AI 반도체 훈풍에 주식부호 100인 자산 18조↑…이재용 39조 '1위'",
+      "source": "이데일리",
+      "pub_date": "2026-12-23T09:47:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0p5LTZIYlNXclIyN1BjakZ3eXdrZnBKSXNPcHZzcFBaZnNfczQzLWxmc1Fvd1E1ZGVsLVJ0Z18yY25zRHVBbFlIS1c4c0NIMlVBV2JabncyNnM4QXc1NG0xUXVlRE1QU09YMlZiMk9xMzBoZm9IZ1JCRzJfZl9VNQ?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "AI 반도체 랠리에 주식부호 18조 불렸다…이재용 39조 ‘압도적 1위’",
+      "source": "https://www.moneystorm.kr/",
+      "pub_date": "2026-12-23T09:43:48+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYzctNXE4R1pWUGlWekdaeXg2V1NJWXpSQkZ2b3JJSkNFQVlKd1hpT18tSVFBYnlIc1A0RTM0c21XWGg1ODFVTEo5d0d6ZUU5VGtIWG9SU3NrYWJZdjhnczVUVTJ2alFCMHc?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "AI 반도체가 밀고 이재용 웃었다",
+      "source": "공공뉴스",
+      "pub_date": "2026-12-23T09:41:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odmRwMTY0VVlzd2YtV0pTOF9VcmlLbkJ3dTRWVXE5bTdpSm1KVnk5X3l6YTVhTnlGQ3gwd1B4dElhY1ljc2VvWGEwYlJEQzh6RmZ3d1JabzJ4VFlYbTFiQmNHZWp3NXdIdWZR0gFuQVVfeXFMTnRBaEpRV1RHX2stMGZqLXZ0YWxXZUdfOERMYjZRVGhJWUdoRllaZUxFTHdHTVA4OHl2X1NwUmVseURCVmpoZFB6YkhES3owUE5hNG1KOHN5SWxNQnF3dkVFTzdnQm5EYXhrUzdzU3c?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
+      "source": "TradingView",
+      "pub_date": "2026-12-23T05:20:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzFkMzVuRUszV2I0Y3ZzSjJGX2pfcGgtb0FoN3p1NmlSb3dhUWtDOVFtNHhyS1B4ckotaFljaFExOHBmUlJWVm9zeG5aMzlsY1BDcHliVmtJSURnbW1xTVRiVmpncmdhSXFLRENGdFgzSXhIc3Y4WFRYeUNGcWNmeUVfSFd6cU5CbXRkLUtFUkpnakpic3JYN2t0aEdGU1FyZDMxaGhzVVBBcVptemxpZkNxQWJGbXluUkE?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
       "source": "TIKR.com",
@@ -500,6 +520,13 @@
       "source": "TipRanks",
       "pub_date": "2026-12-22T22:33:10+09:00",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzhHQl9PVXJ4TllxQXA4RVMxUlh0Q0IyVkgta1FRY25DX0V3Qm13YU1qN3NGTnhRMTY0Vm9hSjRfZXRWakVvV21mejRnaHM0LThWWUprR2RjTWMzMmVTMlFrMWVnRnNyYzFYYUdqNTdzcFVSb0ZHZGhjVXJsaklNQy1CTWJaZFJUQ2hfdHU1X2V3YzhoVDJqaFJaaGZkYW82cTIyb2ZXSQ?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Michael Burry Dumped His Nvidia Calls in Under a Week and Is Shorting Palantir Again",
+      "source": "24/7 Wall St.",
+      "pub_date": "2026-12-22T21:32:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjVqMXlZN052YmNYWTZtVTA0WTJwQk1Jcy0wRkVGcjJGXzNaNmVlb0JPTzJ1MjhRMjhCb2x1TURGWi1EVnQ2dXFyZFNsbUFZYlZwTzZ3X2FLX0tVM2JjdkpFLWxSNXNtUjBHcW1lOW1NbGlVcmpPMDA5QTdRcWVVbi12bnNiQmFlVE5tY2V5OXZINDVMbWJCa05sbEtlSndJZ0JMRVBmdkkwNVNoeUllcFhBSkt5LXI3NjVxc2tjTVpBalR6TjQw?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -522,41 +549,6 @@
       "pub_date": "2026-12-22T18:39:31+09:00",
       "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSW5rcGJ0anhjTWVoUWxpWGhWLWlwQlIyYWJ4RWFCT0tqQWxyWHJyV0dGcmVmbWpxQzJVRDlqWE52dy1fU1BOZEhQZnkzZzcwMkhXTXg3eHFKVmNNUTFYaldENE1BeGVIbFI1ZjZ6SGREeGNyOEsxMmdkYVF3Z1UwU1k1VUdIOWg3MVlRT1IyNHNaOUNVOGx1ZUp4N0VncVZiRGIwYjhaTERSQnF6bVVTYmUwNGVia0R1LTd5UW0yR1FIS3FxMUJZVUFRWVJNR0hycllMVmdIWVViOVNEazRqT29sT1QwSFAyZFh2Vm1Ra3dId0tBMHhEaEdhU3Bsd0hLTmUxVUFydXlqbE8tOVkyN3ZDZE1JdWxBVlljak9fUDU1RThtay03UUNxWVJESFVjTnpWeQ?oc=5",
       "query": "AI 반도체 주식"
-    },
-    {
-      "title": "\"A Ridiculous Half-Trillion\": Burry Bet Against Palantir and \"Safe\" Stocks",
-      "source": "Oninvest",
-      "pub_date": "2026-12-22T18:01:57+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORDl0VzVrRzJUUmo4VFR6S3UxZlF4TUNFYVYycjdFQkF6QW5lTEdYZms4SVBTeHVWNERFaFF6M0NVdTdfcHFLUXVGbUtZWXR3YUE0RXFYT0dka190QlZIbWZWeV9leXkzb0Q2ZlFaY0JnaE9vMWJjVmpNYTRUaGVROVphXzNJdnRmejZsZktLSG1KR1VCWWRId2JuR1FqeXpaUy1J?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA)",
-      "source": "Seeking Alpha",
-      "pub_date": "2026-12-22T17:50:05+09:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "Michael Burry exits Nvidia position, reopens Palantir short",
-      "source": "TradingView",
-      "pub_date": "2026-12-22T17:50:05+09:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkhjR2I5MU5VQ01fdldzSXlQbUlPVktPX0RkbGk1WmZHWG1IbE1EeFdPVGpsU1VjYlFwZkR5TzRfem5FVy1sX2N3X0hUbjhicjVMTGdGY3FXY0c5ZDJCMkRGWmQ3dU1DZFEtMk0yLWpJSXJSQnBSdXpNR2E3dEp6VEUybm9fM2kzYXZjT1lPU2FKejlqalZZVzJiRlJuRkc4eUxxLXNST28yUXBFWENHNy1oNDF5d1Z5TTJ3TmtB?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "Burry Liquidates Nvidia Stake Within Five Days, Then Shorts Palantir Again, Calling Valuation \"Ridiculous\"",
-      "source": "BigGo Finance",
-      "pub_date": "2026-12-22T09:25:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbWs1Mk1LN0tacmVTNkN4VU9PVU44cjg0eVdSWXpSRmFPcnRGd0xkZ2ZUY0V4Mlh1OE1fbE4wQ2xUZ01NWTVNNktVR01SRXc3MFRGaFk1SUd3d3J6eDFJR0dLTHNFVWZES0lKTk9xT3hNSHBTT0E?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?",
-      "source": "24/7 Wall St.",
-      "pub_date": "2026-12-21T22:33:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUDMxNnVCOHljb25FRVFWNlo3YTdDaDJlQnRlQlJjaWRaOC1oVzR1YzhlUU8xRlZNUFRic1hqWEZ4V1pwQTdGWnR2M2tZU052SVpSRjRYLUVicUphVHVGaHUtMFF1aDhfenZyLTNrQVdJYl9qU3lYTVNSMVFVLV9oMkU0d3c2YXZXbTQxZU5BcHg4czJrdUY2OF9oXzdjOW5VU2ZMM0hySW9NV09qc0VwbGlIQ3l0QQ?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
     }
   ],
   "news_count": 10,
