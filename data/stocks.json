@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 16:02",
-  "updated_at_iso": "2026-12-23T16:02:15.045214+09:00",
+  "updated_at": "2026-12-24 09:03",
+  "updated_at_iso": "2026-12-24T09:03:54.605576+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -10,12 +10,11 @@
       "name_en": "NVIDIA Corporation",
       "sector": "AI 칩",
       "currency": "USD",
-      "price": 134.93,
+      "price": 140.81,
       "prev_close": 141.44,
-      "change": -6.51,
-      "change_pct": -4.6,
+      "change": -0.63,
+      "change_pct": -0.45,
       "spark": [
-        165.05,
         155.38,
         149.3,
         150.49,
@@ -34,11 +33,12 @@
         123.28,
         137.77,
         141.22,
-        141.44
+        141.44,
+        140.81
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 136.45,
-      "day_low": 133.89,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 141.15,
+      "day_low": 133.607,
       "week52_high": 243.37,
       "week52_low": 118.25,
       "yahoo_url": "https://finance.yahoo.com/quote/NVDA"
@@ -49,12 +49,11 @@
       "name_en": "Microsoft Corporation",
       "sector": "클라우드·빅테크",
       "currency": "USD",
-      "price": 458.91,
+      "price": 460.21,
       "prev_close": 458.76,
-      "change": 0.15,
-      "change_pct": 0.03,
+      "change": 1.45,
+      "change_pct": 0.32,
       "spark": [
-        492.5,
         496.13,
         489.93,
         492.85,
@@ -73,11 +72,12 @@
         422.29,
         439.2,
         452.15,
-        458.76
+        458.76,
+        460.21
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 462.65,
-      "day_low": 455.35,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 460.32,
+      "day_low": 454.6,
       "week52_high": 559.15,
       "week52_low": 349.2,
       "yahoo_url": "https://finance.yahoo.com/quote/MSFT"
@@ -88,12 +88,11 @@
       "name_en": "Alphabet Inc.",
       "sector": "클라우드·빅테크",
       "currency": "USD",
-      "price": 289.92,
+      "price": 289.42,
       "prev_close": 290.16,
-      "change": -0.24,
-      "change_pct": -0.08,
+      "change": -0.74,
+      "change_pct": -0.26,
       "spark": [
-        282.1,
         279.05,
         273.1,
         274.96,
@@ -112,11 +111,12 @@
         266.0,
         279.92,
         282.49,
-        290.16
+        290.16,
+        289.42
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 290.17,
-      "day_low": 286.717,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 290.25,
+      "day_low": 286.89,
       "week52_high": 408.61,
       "week52_low": 259.0,
       "yahoo_url": "https://finance.yahoo.com/quote/GOOGL"
@@ -127,12 +127,11 @@
       "name_en": "Meta Platforms, Inc.",
       "sector": "클라우드·빅테크",
       "currency": "USD",
-      "price": 732.04,
+      "price": 730.22,
       "prev_close": 722.49,
-      "change": 9.55,
-      "change_pct": 1.32,
+      "change": 7.73,
+      "change_pct": 1.07,
       "spark": [
-        597.6,
         589.82,
         609.89,
         628.96,
@@ -151,11 +150,12 @@
         677.91,
         703.8,
         712.46,
-        722.49
+        722.49,
+        730.22
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 735.859,
-      "day_low": 725.08,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 736.98,
+      "day_low": 722.78,
       "week52_high": 779.82,
       "week52_low": 520.26,
       "yahoo_url": "https://finance.yahoo.com/quote/META"
@@ -166,12 +166,11 @@
       "name_en": "Amazon.com, Inc.",
       "sector": "클라우드·빅테크",
       "currency": "USD",
-      "price": 272.83,
+      "price": 273.24,
       "prev_close": 269.62,
-      "change": 3.21,
-      "change_pct": 1.19,
+      "change": 3.62,
+      "change_pct": 1.34,
       "spark": [
-        255.39,
         252.29,
         244.43,
         254.12,
@@ -190,11 +189,12 @@
         250.29,
         259.43,
         264.38,
-        269.62
+        269.62,
+        273.24
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 273.0,
-      "day_low": 269.88,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 273.3,
+      "day_low": 270.01,
       "week52_high": 287.2,
       "week52_low": 196.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AMZN"
@@ -205,12 +205,11 @@
       "name_en": "Palantir Technologies Inc.",
       "sector": "AI 소프트웨어",
       "currency": "USD",
-      "price": 205.75,
+      "price": 207.83,
       "prev_close": 207.04,
-      "change": -1.29,
-      "change_pct": -0.62,
+      "change": 0.79,
+      "change_pct": 0.38,
       "spark": [
-        159.36,
         161.18,
         163.59,
         172.17,
@@ -229,11 +228,12 @@
         182.96,
         194.8,
         204.26,
-        207.04
+        207.04,
+        207.83
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 206.24,
-      "day_low": 202.0,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 208.53,
+      "day_low": 203.33,
       "week52_high": 212.94,
       "week52_low": 106.37,
       "yahoo_url": "https://finance.yahoo.com/quote/PLTR"
@@ -244,12 +244,11 @@
       "name_en": "Advanced Micro Devices, Inc.",
       "sector": "AI 칩",
       "currency": "USD",
-      "price": 475.64,
+      "price": 487.62,
       "prev_close": 504.94,
-      "change": -29.3,
-      "change_pct": -5.8,
+      "change": -17.32,
+      "change_pct": -3.43,
       "spark": [
-        453.46,
         413.27,
         406.03,
         424.54,
@@ -268,11 +267,12 @@
         454.45,
         507.18,
         512.84,
-        504.94
+        504.94,
+        487.62
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 479.75,
-      "day_low": 463.0,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 490.21,
+      "day_low": 467.397,
       "week52_high": 658.52,
       "week52_low": 188.22,
       "yahoo_url": "https://finance.yahoo.com/quote/AMD"
@@ -283,12 +283,11 @@
       "name_en": "Broadcom Inc.",
       "sector": "AI 칩",
       "currency": "USD",
-      "price": 388.94,
+      "price": 399.65,
       "prev_close": 399.79,
-      "change": -10.85,
-      "change_pct": -2.71,
+      "change": -0.14,
+      "change_pct": -0.04,
       "spark": [
-        313.55,
         301.08,
         300.86,
         312.34,
@@ -307,11 +306,12 @@
         360.68,
         389.05,
         391.05,
-        399.79
+        399.79,
+        399.65
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 389.63,
-      "day_low": 378.66,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 400.68,
+      "day_low": 384.0,
       "week52_high": 495.0,
       "week52_low": 278.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AVGO"
@@ -322,12 +322,11 @@
       "name_en": "Taiwan Semiconductor Manufacturing Company Limited",
       "sector": "AI 칩",
       "currency": "USD",
-      "price": 347.09,
+      "price": 349.85,
       "prev_close": 358.04,
-      "change": -10.95,
-      "change_pct": -3.06,
+      "change": -8.19,
+      "change_pct": -2.29,
       "spark": [
-        363.6,
         349.2,
         342.34,
         353.34,
@@ -346,13 +345,14 @@
         333.4,
         357.07,
         355.06,
-        358.04
+        358.04,
+        349.85
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 347.18,
-      "day_low": 341.33,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 350.345,
+      "day_low": 338.97,
       "week52_high": 487.47,
-      "week52_low": 292.2,
+      "week52_low": 296.23,
       "yahoo_url": "https://finance.yahoo.com/quote/TSM"
     },
     {
@@ -361,12 +361,11 @@
       "name_en": "Invesco QQQ Trust",
       "sector": "ETF",
       "currency": "USD",
-      "price": 669.19,
+      "price": 677.26,
       "prev_close": 677.99,
-      "change": -8.8,
-      "change_pct": -1.3,
+      "change": -0.73,
+      "change_pct": -0.11,
       "spark": [
-        651.03,
         638.1,
         633.93,
         650.99,
@@ -385,11 +384,12 @@
         638.94,
         667.39,
         677.9,
-        677.99
+        677.99,
+        677.26
       ],
-      "market_time": "2026-12-23 06:00",
-      "day_high": 670.27,
-      "day_low": 663.36,
+      "market_time": "2026-12-24 06:00",
+      "day_high": 677.74,
+      "day_low": 666.395,
       "week52_high": 762.86,
       "week52_low": 555.6,
       "yahoo_url": "https://finance.yahoo.com/quote/QQQ"
@@ -405,7 +405,6 @@
       "change": -5000.0,
       "change_pct": -0.42,
       "spark": [
-        1085000.0,
         1158000.0,
         1030000.0,
         1053000.0,
@@ -430,10 +429,10 @@
         1177000.0
       ],
       "market_time": "2026-12-23 15:30",
-      "day_high": 1215000.0,
-      "day_low": 1172000.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 2987000.0,
-      "week52_low": 581000.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -447,7 +446,6 @@
       "change": 1900.0,
       "change_pct": 1.06,
       "spark": [
-        177500.0,
         189400.0,
         170700.0,
         171300.0,
@@ -472,14 +470,21 @@
         180800.0
       ],
       "market_time": "2026-12-23 15:30",
-      "day_high": 185700.0,
-      "day_low": 179100.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 374500.0,
-      "week52_low": 110400.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "Not Nvidia. Not Palantir. The Hottest Big Stock of 2026 Is a Vaccine Maker -- Recently Up 720%!",
+      "source": "Nasdaq",
+      "pub_date": "2026-12-24T00:20:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOW5KdmtLUGotX25CSGtHTmNZLUxObWJHVWtBU0lZa2xzVTFpOVZGNG16Z0cxMlJDRXFGSFowSEg2SEM5cjlnVEJ2dkFHOUJ1UkhTUTFxMkcxOG1jRkdqbDJ6SXNpV2MyTml1U09DSmQ1alB0d2ZmVVNyLTVzYjFKQnF1VGZPOXBzWmZLcTFxVjhvNmZZaWxBaW5Nb3kxaXBFWXhXM3VMVGk?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "AI 반도체 훈풍에 주식부호 100인 자산 18조↑…이재용 39조 '1위'",
       "source": "이데일리",
@@ -516,6 +521,13 @@
       "query": "AI 반도체 주식"
     },
     {
+      "title": "Michael Burry: “The AI Bubble Has Popped.” He’s Shorting Palantir Again and Circling Anthropic",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23T00:10:18+09:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0ROemF5Q3lhNTJRNXZBZE9VZXVTUEhWemJiT0pvYjN2UWZKYzhtcEUxS3ZyR2NlUkY4aENIam03aDhhbzltS2VmWTlMSmlDdUotZU1vNXlfRzNNZGxmRDdnNElqM21vc0RpaUZaU2dSc2tLeFI5NmszTVJCanFOWlRCXzBadEdhbS03Q3F0ZUdrQlhrX2tyNHMyMA?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
       "title": "Michael Burry Exits Nvidia, Re-Shorts Palantir — Here’s What He Bought Instead",
       "source": "TipRanks",
       "pub_date": "2026-12-22T22:33:10+09:00",
@@ -535,20 +547,6 @@
       "pub_date": "2026-12-22T20:25:19+09:00",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWctcVJ2bFdNbWczRllHeTBPN2hja055VjNRbXRhcUtVNjBpY2RXd0pkcVhNdS1WRnlLeGc3ZktUZUFxMWlkbXE5M0RncHYzcVc1ZmhpcnFKTWVmRlhhSnNrTHRpUU5iUkFIRU1mVE9EVURmcmQtbTY1QUN5WFY1RGVkRW5FVktidlhVWUtNMTZqR0pTMVl4MkpSOHBYWFNreEpPRGdNcVdSdjhCRkMwVzViUnE1NTRnRC1jcDh3WUZJR0p1?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "Nvidia, Palantir, Amazon, Meta: Cathie Wood Sells $8.5M of These Four Tech Stocks, Bets $1.7M on One Underdog",
-      "source": "TipRanks",
-      "pub_date": "2026-12-22T20:13:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVVZaTmh1eG8xb1NsRWVudEcwYl9fa2FWUVlSeWlaSnBsVGM4WTI1ZG1FZENhUl9IRXBjMHpXWU43M0NObmhZV3JWdzIxN2FPZzdNcXVyUGw1SFYxTmpqeGp3ZnZYaHo2TlVTTWl1bTRLQmdwdUM0UnZ2RGp4ZFJZUzlSWndBaG1iaWxCY2QzcnI1U096OUFqUXNNdVQzY0xLdzdfTmQza0hqZlR2ZFJBSjNiSU5ubGxucGdfdjZ2bGdTSFByRmlOcHhPMFE?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "모건스탠리 마이크 윌슨 “S&P 500 지수 20% 상승 여력”···AI·반도체 비중 확대 촉구",
-      "source": "Benzinga",
-      "pub_date": "2026-12-22T18:39:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSW5rcGJ0anhjTWVoUWxpWGhWLWlwQlIyYWJ4RWFCT0tqQWxyWHJyV0dGcmVmbWpxQzJVRDlqWE52dy1fU1BOZEhQZnkzZzcwMkhXTXg3eHFKVmNNUTFYaldENE1BeGVIbFI1ZjZ6SGREeGNyOEsxMmdkYVF3Z1UwU1k1VUdIOWg3MVlRT1IyNHNaOUNVOGx1ZUp4N0VncVZiRGIwYjhaTERSQnF6bVVTYmUwNGVia0R1LTd5UW0yR1FIS3FxMUJZVUFRWVJNR0hycllMVmdIWVViOVNEazRqT29sT1QwSFAyZFh2Vm1Ra3dId0tBMHhEaEdhU3Bsd0hLTmUxVUFydXlqbE8tOVkyN3ZDZE1JdWxBVlljak9fUDU1RThtay03UUNxWVJESFVjTnpWeQ?oc=5",
-      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
