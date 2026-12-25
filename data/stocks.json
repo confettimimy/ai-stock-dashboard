@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 09:09",
-  "updated_at_iso": "2026-12-25T09:09:04.036698+09:00",
+  "updated_at": "2026-12-25 16:07",
+  "updated_at_iso": "2026-12-25T16:07:37.125157+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -498,6 +498,13 @@
       "query": "AI 반도체 주식"
     },
     {
+      "title": "[미국주식 분석] 나스닥 0.63% 올랐지만 반도체지수는 석 달새 26% 빠져… AI 버블 경계감 여전",
+      "source": "CEO Economy",
+      "pub_date": "2026-12-25T07:06:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yN1JrMVpMRjdSdC14X0ZDRFp5a0VoNklrMUhyQjZiWVIxZHowdHdtQUtwQ0VhM2txS3R1WnVibncxbGs2YUZLenVPQUwxYXFMd0RESmI4ZjFTazZYeS11Q0loWUpMdw?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
       "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A",
       "source": "네이버 프리미엄콘텐츠",
       "pub_date": "2026-12-24T17:46:00+09:00",
@@ -529,7 +536,7 @@
       "title": "AI 반도체가 밀고 이재용 웃었다",
       "source": "공공뉴스",
       "pub_date": "2026-12-23T09:41:51+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odmRwMTY0VVlzd2YtV0pTOF9VcmlLbkJ3dTRWVXE5bTdpSm1KVnk5X3l6YTVhTnlGQ3gwd1B4dElhY1ljc2VvWGEwYlJEQzh6RmZ3d1JabzJ4VFlYbTFiQmNHZWp3NXdIdWZR0gFuQVVfeXFMTnRBaEpRV1RHX2stMGZqLXZ0YWxXZUdfOERMYjZRVGhJWUdoRllaZUxFTHdHTVA4OHl2X1NwUmVseURCVmpoZFB6YkhES3owUE5hNG1KOHN5SWxNQnF3dkVFTzdnQm5EYXhrUzdzU3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QRkktUGwwbWkxeWNzdUdoRDVvMXNNWElnZm96OUQ2MGFDWEliSVBPTHk3LWxrNHEyRmVWd0VvV1JIZUxoSHg2T3JQN1Q2TVhYTFdueHhXdmhKaEQwNURpVzBrR0RENnllSGfSAW5BVV95cUxOdEFoSlFXVEdfay0wZmotdnRhbFdlR184RExiNlFUaElZR2hGWVplTEVMd0dNUDg4eXZfU3BSZWx5REJWamhkUHpiSERLejBQTmE0bUo4c3lJbE1CcXd2RUVPN2dCbkRheGtTN3NTdw?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -552,13 +559,6 @@
       "pub_date": "2026-12-23T01:57:53+09:00",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVJYLV9RNnU3eXdPZ0VEd1JTNXVRRVF0VmlVMTAzSXdBWFQ2azJuMHhVcTZacUpVcUpCSUVUMG92X3llWmVUNWRqbUM3ekp4TVJ3WHFrTUc1YXNzNF9pQWlQN3puWVFNRDBHVjROb2dySURjdEEzcG5LSG1RTDAtQlZRWmJmd0NOZUIySE5kUXYyVHZMOFNJLWxTLU9FNUJCc0MyWE1zd2ZyR1NkSHFJbkd3VnI5cVBr?oc=5",
       "query": "AI 반도체 주식"
-    },
-    {
-      "title": "Michael Burry Exits Nvidia, Re-Shorts Palantir — Here’s What He Bought Instead",
-      "source": "TipRanks",
-      "pub_date": "2026-12-22T22:33:10+09:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzhHQl9PVXJ4TllxQXA4RVMxUlh0Q0IyVkgta1FRY25DX0V3Qm13YU1qN3NGTnhRMTY0Vm9hSjRfZXRWakVvV21mejRnaHM0LThWWUprR2RjTWMzMmVTMlFrMWVnRnNyYzFYYUdqNTdzcFVSb0ZHZGhjVXJsaklNQy1CTWJaZFJUQ2hfdHU1X2V3YzhoVDJqaFJaaGZkYW82cTIyb2ZXSQ?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
     }
   ],
   "news_count": 10,
