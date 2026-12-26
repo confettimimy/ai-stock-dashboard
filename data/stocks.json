@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 16:07",
-  "updated_at_iso": "2026-12-25T16:07:37.125157+09:00",
+  "updated_at": "2026-12-26 09:10",
+  "updated_at_iso": "2026-12-26T09:10:09.654931+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -443,7 +443,7 @@
       "day_high": 1208000.0,
       "day_low": 1171000.0,
       "week52_high": 2987000.0,
-      "week52_low": 588000.0,
+      "week52_low": 590000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -485,11 +485,18 @@
       "day_high": 185000.0,
       "day_low": 181600.0,
       "week52_high": 374500.0,
-      "week52_low": 111100.0,
+      "week52_low": 112400.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "[미국주식 분석] 필라델피아반도체지수 고점 대비 -26%…AI 바스켓 쏠림에 버블 경계론 재점화",
+      "source": "CEO Economy",
+      "pub_date": "2026-12-25T15:06:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUnJMdzJQX20yT0Y3OVZhcnYxaml2RERUZmVXWEN5SkJUeWs0TTlhV0R3em1UZlc3aEd2M2NwYllidzE0TVAyMHVZV1RCYlNvcVkyX2I0TDJQVDMtWHVpdmYwenFzdw?oc=5",
+      "query": "AI 반도체 주식"
+    },
     {
       "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소",
       "source": "제민일보",
@@ -551,13 +558,6 @@
       "source": "TIKR.com",
       "pub_date": "2026-12-23T04:17:55+09:00",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1dsMWZnTjhvc21reTBzVTJlcDluTXo1czh4eDM2VWxkanNUdEFpbnpOb0txNV9ZZTZkc0FJdjRUMWUtbjFNdnpWa1NlOHROcjhDTGhUSjVQNFFjdC1TdEtBR0JibVZSR25xTGZHMm1xcUNkRHhtQ1ZUWFdtaTBmNHE3WlZvTDR3SzdSeDlHMW1GMjVoM0ZZbXpMWVg?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "Anthropic Sinks 7% as Chip Export Curbs Hit AI Stocks: Burry Says “The AI Bubble Has Popped”",
-      "source": "TIKR.com",
-      "pub_date": "2026-12-23T01:57:53+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVJYLV9RNnU3eXdPZ0VEd1JTNXVRRVF0VmlVMTAzSXdBWFQ2azJuMHhVcTZacUpVcUpCSUVUMG92X3llWmVUNWRqbUM3ekp4TVJ3WHFrTUc1YXNzNF9pQWlQN3puWVFNRDBHVjROb2dySURjdEEzcG5LSG1RTDAtQlZRWmJmd0NOZUIySE5kUXYyVHZMOFNJLWxTLU9FNUJCc0MyWE1zd2ZyR1NkSHFJbkd3VnI5cVBr?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
