@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 16:09",
-  "updated_at_iso": "2026-12-26T16:09:44.700519+09:00",
+  "updated_at": "2026-12-27 09:10",
+  "updated_at_iso": "2026-12-27T09:10:42.215825+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -361,7 +361,7 @@
       "day_high": 352.809,
       "day_low": 346.88,
       "week52_high": 487.47,
-      "week52_low": 298.52,
+      "week52_low": 298.65,
       "yahoo_url": "https://finance.yahoo.com/quote/TSM"
     },
     {
@@ -398,7 +398,7 @@
         680.84
       ],
       "market_time": "2026-12-25 03:00",
-      "day_high": 683.475,
+      "day_high": 683.486,
       "day_low": 678.54,
       "week52_high": 762.86,
       "week52_low": 555.6,
@@ -443,7 +443,7 @@
       "day_high": 1208000.0,
       "day_low": 1171000.0,
       "week52_high": 2987000.0,
-      "week52_low": 590000.0,
+      "week52_low": 625000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -485,11 +485,25 @@
       "day_high": 185000.0,
       "day_low": 181600.0,
       "week52_high": 374500.0,
-      "week52_low": 112400.0,
+      "week52_low": 118200.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "Michael Burry Pivots From Nvidia to Short an AI 'Bubble Stock' Lurking in Most Retirement Portfolios",
+      "source": "FinanceBuzz",
+      "pub_date": "2026-12-26T19:30:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SVHNFM3ZzRU1VTUJZc3hrd2k0N0hhekNKcE9PMG45TTNhU3dpdXFOT19HNGNVYlVPVnYyOU5PcEtLR3V1NXd2VFRUc1BnNzZacmtmV2hvTlZIRXY4RUVCaWRUeEViUnJfYzJDQUxiZEhCT1kxcE5UMg?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "Adria Cimino names four AI stocks to buy ahead of a possible 2027 rally: Nvidia, Palantir, Alphabet and Broadcom.",
+      "source": "Pluang",
+      "pub_date": "2026-12-26T19:07:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkYldONmp3TVBlQ0lkb2xyU1NFa1BWbEpaWDhMOW1fSUFHams1UGFNV3lSOVhtUk5rSXBmRERvLTllZmhBeHBqRVpuVFc4VVZtZDRaWHlvYnR3eU5SbnRWZE10UUdwbEdYU0tneU15M0dEd096UXc?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
     {
       "title": "[미국주식 분석] 필라델피아반도체지수 고점 대비 -26%…AI 바스켓 쏠림에 버블 경계론 재점화",
       "source": "CEO Economy",
@@ -543,21 +557,7 @@
       "title": "AI 반도체가 밀고 이재용 웃었다",
       "source": "공공뉴스",
       "pub_date": "2026-12-23T09:41:51+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QRkktUGwwbWkxeWNzdUdoRDVvMXNNWElnZm96OUQ2MGFDWEliSVBPTHk3LWxrNHEyRmVWd0VvV1JIZUxoSHg2T3JQN1Q2TVhYTFdueHhXdmhKaEQwNURpVzBrR0RENnllSGfSAW5BVV95cUxOdEFoSlFXVEdfay0wZmotdnRhbFdlR184RExiNlFUaElZR2hGWVplTEVMd0dNUDg4eXZfU3BSZWx5REJWamhkUHpiSERLejBQTmE0bUo4c3lJbE1CcXd2RUVPN2dCbkRheGtTN3NTdw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
-      "source": "TradingView",
-      "pub_date": "2026-12-23T05:20:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzFkMzVuRUszV2I0Y3ZzSjJGX2pfcGgtb0FoN3p1NmlSb3dhUWtDOVFtNHhyS1B4ckotaFljaFExOHBmUlJWVm9zeG5aMzlsY1BDcHliVmtJSURnbW1xTVRiVmpncmdhSXFLRENGdFgzSXhIc3Y4WFRYeUNGcWNmeUVfSFd6cU5CbXRkLUtFUkpnakpic3JYN2t0aEdGU1FyZDMxaGhzVVBBcVptemxpZkNxQWJGbXluUkE?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-      "source": "TIKR.com",
-      "pub_date": "2026-12-23T04:17:55+09:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1dsMWZnTjhvc21reTBzVTJlcDluTXo1czh4eDM2VWxkanNUdEFpbnpOb0txNV9ZZTZkc0FJdjRUMWUtbjFNdnpWa1NlOHROcjhDTGhUSjVQNFFjdC1TdEtBR0JibVZSR25xTGZHMm1xcUNkRHhtQ1ZUWFdtaTBmNHE3WlZvTDR3SzdSeDlHMW1GMjVoM0ZZbXpMWVg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odmRwMTY0VVlzd2YtV0pTOF9VcmlLbkJ3dTRWVXE5bTdpSm1KVnk5X3l6YTVhTnlGQ3gwd1B4dElhY1ljc2VvWGEwYlJEQzh6RmZ3d1JabzJ4VFlYbTFiQmNHZWp3NXdIdWZR0gFuQVVfeXFMTnRBaEpRV1RHX2stMGZqLXZ0YWxXZUdfOERMYjZRVGhJWUdoRllaZUxFTHdHTVA4OHl2X1NwUmVseURCVmpoZFB6YkhES3owUE5hNG1KOHN5SWxNQnF3dkVFTzdnQm5EYXhrUzdzU3c?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
