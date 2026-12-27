@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 09:10",
-  "updated_at_iso": "2026-12-27T09:10:42.215825+09:00",
+  "updated_at": "2026-12-27 16:10",
+  "updated_at_iso": "2026-12-27T16:10:10.803040+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -491,6 +491,13 @@
   ],
   "news": [
     {
+      "title": "미국 증시 매도세는 끝났는가? S&P 500과 반도체주의 2027년 전망이 엇갈리며 월가 AI 버블 논쟁",
+      "source": "TradingKey",
+      "pub_date": "2026-12-27T09:03:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOWNtSUx0VTY5ZTZtQVAtamZXMHpZQ1REUVBrVHB5eXRncEZsQ01VRFdwNEQzaDhNdjczQU5zMGg4V2J6Q2QyUHAwRzV3alpFLUUtU1hfQXFfN3V1OVpsd3hJOTluZ1Z6bEpLLUZaY2VCdkdDOV9qWmphS1UxQkRPYXdmSVVOQzdmRFlWQmU4QmN4ZDJOVUJobXpEX3dnYl9EOERFYkdkZXd4Z0Y1YjZZWndrUGx3dnVhMmFTNGxDZ1lWVXRwZldlLVRYNzF4MUhlSzVlZXJiXzFwVEJlZk9JVg?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
       "title": "Michael Burry Pivots From Nvidia to Short an AI 'Bubble Stock' Lurking in Most Retirement Portfolios",
       "source": "FinanceBuzz",
       "pub_date": "2026-12-26T19:30:00+09:00",
@@ -502,6 +509,13 @@
       "source": "Pluang",
       "pub_date": "2026-12-26T19:07:38+09:00",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkYldONmp3TVBlQ0lkb2xyU1NFa1BWbEpaWDhMOW1fSUFHams1UGFNV3lSOVhtUk5rSXBmRERvLTllZmhBeHBqRVpuVFc4VVZtZDRaWHlvYnR3eU5SbnRWZE10UUdwbEdYU0tneU15M0dEd096UXc?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
+      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-26T18:22:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -544,20 +558,6 @@
       "source": "이데일리",
       "pub_date": "2026-12-23T09:47:21+09:00",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0p5LTZIYlNXclIyN1BjakZ3eXdrZnBKSXNPcHZzcFBaZnNfczQzLWxmc1Fvd1E1ZGVsLVJ0Z18yY25zRHVBbFlIS1c4c0NIMlVBV2JabncyNnM4QXc1NG0xUXVlRE1QU09YMlZiMk9xMzBoZm9IZ1JCRzJfZl9VNQ?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "AI 반도체 랠리에 주식부호 18조 불렸다…이재용 39조 ‘압도적 1위’",
-      "source": "https://www.moneystorm.kr/",
-      "pub_date": "2026-12-23T09:43:48+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYzctNXE4R1pWUGlWekdaeXg2V1NJWXpSQkZ2b3JJSkNFQVlKd1hpT18tSVFBYnlIc1A0RTM0c21XWGg1ODFVTEo5d0d6ZUU5VGtIWG9SU3NrYWJZdjhnczVUVTJ2alFCMHc?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "AI 반도체가 밀고 이재용 웃었다",
-      "source": "공공뉴스",
-      "pub_date": "2026-12-23T09:41:51+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odmRwMTY0VVlzd2YtV0pTOF9VcmlLbkJ3dTRWVXE5bTdpSm1KVnk5X3l6YTVhTnlGQ3gwd1B4dElhY1ljc2VvWGEwYlJEQzh6RmZ3d1JabzJ4VFlYbTFiQmNHZWp3NXdIdWZR0gFuQVVfeXFMTnRBaEpRV1RHX2stMGZqLXZ0YWxXZUdfOERMYjZRVGhJWUdoRllaZUxFTHdHTVA4OHl2X1NwUmVseURCVmpoZFB6YkhES3owUE5hNG1KOHN5SWxNQnF3dkVFTzdnQm5EYXhrUzdzU3c?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
