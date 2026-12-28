@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 16:10",
-  "updated_at_iso": "2026-12-27T16:10:10.803040+09:00",
+  "updated_at": "2026-12-28 09:05",
+  "updated_at_iso": "2026-12-28T09:05:15.197913+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -415,10 +415,6 @@
       "change": 1000.0,
       "change_pct": 0.08,
       "spark": [
-        1158000.0,
-        1030000.0,
-        1053000.0,
-        1110000.0,
         1237000.0,
         1260000.0,
         1291000.0,
@@ -440,10 +436,10 @@
         1178000.0
       ],
       "market_time": "2026-12-24 15:30",
-      "day_high": 1208000.0,
-      "day_low": 1171000.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 2987000.0,
-      "week52_low": 625000.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -457,10 +453,6 @@
       "change": 2900.0,
       "change_pct": 1.6,
       "spark": [
-        189400.0,
-        170700.0,
-        171300.0,
-        179100.0,
         191700.0,
         193200.0,
         195500.0,
@@ -482,19 +474,26 @@
         183700.0
       ],
       "market_time": "2026-12-24 15:30",
-      "day_high": 185000.0,
-      "day_low": 181600.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "week52_high": 374500.0,
-      "week52_low": 118200.0,
+      "week52_low": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
     {
-      "title": "미국 증시 매도세는 끝났는가? S&P 500과 반도체주의 2027년 전망이 엇갈리며 월가 AI 버블 논쟁",
-      "source": "TradingKey",
-      "pub_date": "2026-12-27T09:03:26+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOWNtSUx0VTY5ZTZtQVAtamZXMHpZQ1REUVBrVHB5eXRncEZsQ01VRFdwNEQzaDhNdjczQU5zMGg4V2J6Q2QyUHAwRzV3alpFLUUtU1hfQXFfN3V1OVpsd3hJOTluZ1Z6bEpLLUZaY2VCdkdDOV9qWmphS1UxQkRPYXdmSVVOQzdmRFlWQmU4QmN4ZDJOVUJobXpEX3dnYl9EOERFYkdkZXd4Z0Y1YjZZWndrUGx3dnVhMmFTNGxDZ1lWVXRwZldlLVRYNzF4MUhlSzVlZXJiXzFwVEJlZk9JVg?oc=5",
+      "title": "주간 경제 뉴스: AI 반도체 공급난, 트럼프 계좌에 스페이스X 주식 증여 외",
+      "source": "Benzinga",
+      "pub_date": "2026-12-28T08:45:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcFpvaUxjZlZiWlVLdnVrOTFpU3NPY20ySzh5MnFEZXRBT1lIbFloTE5rYUtDSzF6YkQySDhiaDVpNXFuQlhzRnpwUEl6RUdzSkUya2xtMjEwcURMLW9MOWdXODFtazRXU3c4YUY3cS1VWG4wOHFQa3JRNldNMmVMT3Z3bU1aRGtjOXZmTm5PLVQ1NTlLYXJlendDMWdUOHBaTzNCUDFfVGZScmxpNTltem9rOWFULU9vS1hzMWZJZDdPc25uR09jcUJYdV9GR1dQb0w3OWxmeDA5Q3Nqai1ZOWEzaTE0UVczMzltcGJXV1diX2FYT2s4MGh1WGItak42YUNXOUtLSmxOZ2FhUTZheWtFU0pEbF84XzluMWFpX0J2dmZjWkhfUmVMZG9iMllGdWpnUTVla3JJSkRFX0pxYTNiX2RaTG5CRjg3UDRyektvZw?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "[미국주식 분석] 브로드컴 AI반도체 매출 245% 폭증, 주가는 보름새 26%↑… 'AI 버블 경계' 논쟁 가열",
+      "source": "CEO Economy",
+      "pub_date": "2026-12-28T00:14:56+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PeHdYMm52cVl2SDY5bkxRQkRzRFRNSExKYlc1WUczOHRWaGVEUE1VT1MzTHJLX05ad0hCdUN4dmFLck5DdDBwRjRad1dzbGxwZjd4cUJQaW9Uc1hSUjZDRzYwZHBNUQ?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -509,13 +508,6 @@
       "source": "Pluang",
       "pub_date": "2026-12-26T19:07:38+09:00",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkYldONmp3TVBlQ0lkb2xyU1NFa1BWbEpaWDhMOW1fSUFHams1UGFNV3lSOVhtUk5rSXBmRERvLTllZmhBeHBqRVpuVFc4VVZtZDRaWHlvYnR3eU5SbnRWZE10UUdwbEdYU0tneU15M0dEd096UXc?oc=5",
-      "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-26T18:22:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
