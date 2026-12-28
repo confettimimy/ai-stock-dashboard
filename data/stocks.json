@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 09:05",
-  "updated_at_iso": "2026-12-28T09:05:15.197913+09:00",
+  "updated_at": "2026-12-28 16:05",
+  "updated_at_iso": "2026-12-28T16:05:10.920714+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1178000.0,
-      "prev_close": 1177000.0,
-      "change": 1000.0,
-      "change_pct": 0.08,
+      "price": 1134000.0,
+      "prev_close": 1178000.0,
+      "change": -44000.0,
+      "change_pct": -3.74,
       "spark": [
         1237000.0,
         1260000.0,
@@ -433,13 +433,14 @@
         1247000.0,
         1182000.0,
         1177000.0,
-        1178000.0
+        1178000.0,
+        1134000.0
       ],
-      "market_time": "2026-12-24 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-28 15:30",
+      "day_high": 1165000.0,
+      "day_low": 1125000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 625000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -448,10 +449,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 183700.0,
-      "prev_close": 180800.0,
-      "change": 2900.0,
-      "change_pct": 1.6,
+      "price": 178700.0,
+      "prev_close": 183700.0,
+      "change": -5000.0,
+      "change_pct": -2.72,
       "spark": [
         191700.0,
         193200.0,
@@ -471,13 +472,14 @@
         185600.0,
         178900.0,
         180800.0,
-        183700.0
+        183700.0,
+        178700.0
       ],
-      "market_time": "2026-12-24 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-28 15:30",
+      "day_high": 182600.0,
+      "day_low": 178700.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 118200.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
@@ -497,6 +499,13 @@
       "query": "AI 반도체 주식"
     },
     {
+      "title": "Palantir Stock Tests $161 Support as Nvidia Partnership Strengthens Sovereign AI Story",
+      "source": "TradingKey",
+      "pub_date": "2026-12-26T23:59:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaXdZeFFZSU15TlYxUzdNc0IybUg4NnJtb3E4TG13QXBfQ1diY0dJOTk0WkFZMmJQWVl4Nk5JY3ZtcEFZdlI3V0Vqd3BET2liYno0SENESWtUSC1ZN0xaYVdZM2Y5YXpUQ2tFY3h4M2cwWFQ2N2JjOWFTZnlRQVBvajNtNTBxdjVidTNJZGJxM1RZbnpRcGVodDZXdV9FOXFEdUZJN0RoRTh5bkR2bmJIUndmTDZlSjVPUjRmaHk5aFQydlE?oc=5",
+      "query": "AI stocks NVIDIA Palantir"
+    },
+    {
       "title": "Michael Burry Pivots From Nvidia to Short an AI 'Bubble Stock' Lurking in Most Retirement Portfolios",
       "source": "FinanceBuzz",
       "pub_date": "2026-12-26T19:30:00+09:00",
@@ -509,13 +518,6 @@
       "pub_date": "2026-12-26T19:07:38+09:00",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkYldONmp3TVBlQ0lkb2xyU1NFa1BWbEpaWDhMOW1fSUFHams1UGFNV3lSOVhtUk5rSXBmRERvLTllZmhBeHBqRVpuVFc4VVZtZDRaWHlvYnR3eU5SbnRWZE10UUdwbEdYU0tneU15M0dEd096UXc?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "[미국주식 분석] 필라델피아반도체지수 고점 대비 -26%…AI 바스켓 쏠림에 버블 경계론 재점화",
-      "source": "CEO Economy",
-      "pub_date": "2026-12-25T15:06:37+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUnJMdzJQX20yT0Y3OVZhcnYxaml2RERUZmVXWEN5SkJUeWs0TTlhV0R3em1UZlc3aEd2M2NwYllidzE0TVAyMHVZV1RCYlNvcVkyX2I0TDJQVDMtWHVpdmYwenFzdw?oc=5",
-      "query": "AI 반도체 주식"
     },
     {
       "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소",
@@ -539,17 +541,17 @@
       "query": "AI 반도체 주식"
     },
     {
+      "title": "SK하이닉스, 여유자금 13조 AI 주식에 투자한다",
+      "source": "비즈워치",
+      "pub_date": "2026-12-24T10:30:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Tl91aGxEdWxYWnRuV0lmNG9pbG44a2d6U0RQMWlBbktJYTdGcDlqWTBFblZHUFduNFNFNzZTb2M5NWFWRjRkY21MSHBKMnNmUTAtMmtHY1BKOWhLV1lVdlhEWndNYmxGU0pLVA?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
       "title": "AI 반도체 주식 반등…무역휴전 연장, 트럼프 \"수출통제 나쁜 상황\"",
       "source": "코리아리포트",
       "pub_date": "2026-12-24T07:53:08+09:00",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WWtvQTA5aGx3Ui1OMFFpVGU4YzRLNGRKaWMtS3Q5d2pqdFpXOFhZUkJTdFg4Q05ZbnV1STBkcUVHUEIta0FuRzVCTDY3TUNHblJzN2ppbnlwVUtJLWR3VFhHckpMbWJ5bXVhQkp5LVM?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "AI 반도체 훈풍에 주식부호 100인 자산 18조↑…이재용 39조 '1위'",
-      "source": "이데일리",
-      "pub_date": "2026-12-23T09:47:21+09:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0p5LTZIYlNXclIyN1BjakZ3eXdrZnBKSXNPcHZzcFBaZnNfczQzLWxmc1Fvd1E1ZGVsLVJ0Z18yY25zRHVBbFlIS1c4c0NIMlVBV2JabncyNnM4QXc1NG0xUXVlRE1QU09YMlZiMk9xMzBoZm9IZ1JCRzJfZl9VNQ?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
