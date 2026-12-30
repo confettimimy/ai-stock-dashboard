@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 09:08",
-  "updated_at_iso": "2026-12-30T09:08:09.323090+09:00",
+  "updated_at": "2026-12-30 16:07",
+  "updated_at_iso": "2026-12-30T16:07:08.470418+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -410,10 +410,10 @@
       "name_en": "SK hynix Inc.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 1157000.0,
-      "prev_close": 1134000.0,
-      "change": 23000.0,
-      "change_pct": 2.03,
+      "price": 1124000.0,
+      "prev_close": 1157000.0,
+      "change": -33000.0,
+      "change_pct": -2.85,
       "spark": [
         1237000.0,
         1260000.0,
@@ -435,13 +435,14 @@
         1177000.0,
         1178000.0,
         1134000.0,
-        1157000.0
+        1157000.0,
+        1124000.0
       ],
-      "market_time": "2026-12-29 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-30 15:30",
+      "day_high": 1132000.0,
+      "day_low": 1109000.0,
       "week52_high": 2987000.0,
-      "week52_low": 0.0,
+      "week52_low": 634000.0,
       "yahoo_url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
@@ -450,10 +451,10 @@
       "name_en": "Samsung Electronics Co., Ltd.",
       "sector": "한국 반도체",
       "currency": "KRW",
-      "price": 181100.0,
-      "prev_close": 178700.0,
-      "change": 2400.0,
-      "change_pct": 1.34,
+      "price": 176100.0,
+      "prev_close": 181100.0,
+      "change": -5000.0,
+      "change_pct": -2.76,
       "spark": [
         191700.0,
         193200.0,
@@ -475,17 +476,25 @@
         180800.0,
         183700.0,
         178700.0,
-        181100.0
+        181100.0,
+        176100.0
       ],
-      "market_time": "2026-12-29 15:30",
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "market_time": "2026-12-30 15:30",
+      "day_high": 177600.0,
+      "day_low": 175100.0,
       "week52_high": 374500.0,
-      "week52_low": 0.0,
+      "week52_low": 118700.0,
       "yahoo_url": "https://finance.yahoo.com/quote/005930.KS"
     }
   ],
   "news": [
+    {
+      "title": "[애널픽] AI 투자 지형 넓어진다...새해 해외주식 10선",
+      "source": "뷰어스",
+      "pub_date": "2026-12-30T08:29:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIRk4tUEN2aVZRbjFwSWI1SWluLV9XOVVBZE04X2wyZVp6SnNrcm1jYkJfMlFabFE2SUFhX2M2d2NseTM0QnI2ODZKUS1EUWVBdmNfeWpkREU?oc=5",
+      "query": "AI 반도체 주식"
+    },
     {
       "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
       "source": "TipRanks",
@@ -548,13 +557,6 @@
       "pub_date": "2026-12-26T18:22:02+09:00",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
       "query": "AI stocks NVIDIA Palantir"
-    },
-    {
-      "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소",
-      "source": "제민일보",
-      "pub_date": "2026-12-25T08:29:15+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5",
-      "query": "AI 반도체 주식"
     }
   ],
   "news_count": 10,
