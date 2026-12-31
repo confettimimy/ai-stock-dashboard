@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 09:12",
-  "updated_at_iso": "2026-12-31T09:12:36.687093+09:00",
+  "updated_at": "2026-12-31 16:07",
+  "updated_at_iso": "2026-12-31T16:07:58.362732+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -514,9 +514,9 @@
     },
     {
       "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
-      "source": "TipRanks",
-      "pub_date": "2026-12-29T18:32:01+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2s4YnBMTV8xV0RTeGlPTGg3dVNSaXRlTEt2eXNvX2dXUXdhckE4SDUxb0FqYjJYX3NwbDROUDFSTzdPYTI0RlpUMElIdzBOTHc5Tl9PR1hnclVFZk93eE5nVUNhYkJoTlYxMG1TUHJDX0tweE1SS183M3FrRGs2SWpWS2R1NkZsN0Fubjd0V3V5dXFjNy10Q0c1Yk80dE8xckV3aTVkWU1CcVJrUHVESnNQNURwYV8yUVZF?oc=5",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-30T02:32:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGNRZ0hzZl9NcUtPbmJLVW1WbkFGQTRMSm9fSGptYl8zSGRMVHRxN2dpRTJteWJSdnVpcTNpZ09ROXV4RnRWVEVqanBMbWt5SldHUkRWLUlCemhtejltSWtJTi16cExCODdyRmpCMGRaSmNoMjJMb3B5MTlOSXpXMV9aNFJyVDFDd2w3a2FEMXotS0h2Slgw?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -562,10 +562,10 @@
       "query": "AI 반도체 주식"
     },
     {
-      "title": "SK하이닉스, 여유자금 13조 AI 주식에 투자한다",
-      "source": "비즈워치",
-      "pub_date": "2026-12-24T10:30:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Tl91aGxEdWxYWnRuV0lmNG9pbG44a2d6U0RQMWlBbktJYTdGcDlqWTBFblZHUFduNFNFNzZTb2M5NWFWRjRkY21MSHBKMnNmUTAtMmtHY1BKOWhLV1lVdlhEWndNYmxGU0pLVA?oc=5",
+      "title": "[미국주식 분석] 나스닥 0.63% 올랐지만 반도체지수는 석 달새 26% 빠져… AI 버블 경계감 여전",
+      "source": "CEO Economy",
+      "pub_date": "2026-12-25T07:06:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yN1JrMVpMRjdSdC14X0ZDRFp5a0VoNklrMUhyQjZiWVIxZHowdHdtQUtwQ0VhM2txS3R1WnVibncxbGs2YUZLenVPQUwxYXFMd0RESmI4ZjFTazZYeS11Q0loWUpMdw?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
