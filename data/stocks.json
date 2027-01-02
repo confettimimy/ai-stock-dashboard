@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 16:07",
-  "updated_at_iso": "2027-01-01T16:07:00.489451+09:00",
+  "updated_at": "2027-01-02 09:03",
+  "updated_at_iso": "2027-01-02T09:03:44.421195+09:00",
   "market_note": "미국장 종가·한국장 종가 기준 (Yahoo Finance, 최대 20분 지연)",
   "count": 12,
   "stocks": [
@@ -535,9 +535,9 @@
     },
     {
       "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
-      "source": "The Globe and Mail",
-      "pub_date": "2026-12-29T01:19:27+09:00",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSkhGamJWZnBCaGRUeFNYa3VJcm0xaE8wcVN5VGZUXzRmRTFwOFY3c0hweFJwLUJhWEc5T1VoZkd0RkZBekRHeXVYUVJhWDlhUXN4dDBPLXh4WU1BN05LWGJaaEZWU3R4QjIxV09HRHhGR0JMajdQRF83M2IxV3VWSkdqajByUFF2QjljaTc1TWFRbnhXa2tMZ2R6NnM4RXVVV1ZDREYzWURlQjFBemNLdzd0cjNubkZYUXZkU0hTMTRGM3RZZWFwY3I4cjlGeC1nYXVmRjlCNXlNcUh0LXp2VThwVk1SS2lMVEdvZ3pXTmNnSklnbFBV?oc=5",
+      "source": "24/7 Wall St.",
+      "pub_date": "2026-12-29T01:12:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDRjOU1rZFYxRjJJQlhXMkg5c1BwNm5pM3QzQ3Z1d3pwb0JhOXptZVFudUllRk5lQVJSOFFLUTI3eG5wSjktdXFPTkFPNE43QlZ5N3FZTFktQm0yZ0k4LVVEWG9leWp1emkzNXZidTJxZXluZkJhWFgyTGpOc2c1Q2p5OER4Y05jXzlBckd2bF9MNmJSei1vWEZZNkt0R3VOeU1xUHVPaWozcEs5SGRudXVoV0tjZ3VFSFZmcERVT0U?oc=5",
       "query": "AI stocks NVIDIA Palantir"
     },
     {
@@ -545,13 +545,6 @@
       "source": "Benzinga",
       "pub_date": "2026-12-28T08:45:10+09:00",
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcFpvaUxjZlZiWlVLdnVrOTFpU3NPY20ySzh5MnFEZXRBT1lIbFloTE5rYUtDSzF6YkQySDhiaDVpNXFuQlhzRnpwUEl6RUdzSkUya2xtMjEwcURMLW9MOWdXODFtazRXU3c4YUY3cS1VWG4wOHFQa3JRNldNMmVMT3Z3bU1aRGtjOXZmTm5PLVQ1NTlLYXJlendDMWdUOHBaTzNCUDFfVGZScmxpNTltem9rOWFULU9vS1hzMWZJZDdPc25uR09jcUJYdV9GR1dQb0w3OWxmeDA5Q3Nqai1ZOWEzaTE0UVczMzltcGJXV1diX2FYT2s4MGh1WGItak42YUNXOUtLSmxOZ2FhUTZheWtFU0pEbF84XzluMWFpX0J2dmZjWkhfUmVMZG9iMllGdWpnUTVla3JJSkRFX0pxYTNiX2RaTG5CRjg3UDRyektvZw?oc=5",
-      "query": "AI 반도체 주식"
-    },
-    {
-      "title": "[미국주식 분석] 브로드컴 AI반도체 매출 245% 폭증, 주가는 보름새 26%↑… 'AI 버블 경계' 논쟁 가열",
-      "source": "CEO Economy",
-      "pub_date": "2026-12-28T00:14:56+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PeHdYMm52cVl2SDY5bkxRQkRzRFRNSExKYlc1WUczOHRWaGVEUE1VT1MzTHJLX05ad0hCdUN4dmFLck5DdDBwRjRad1dzbGxwZjd4cUJQaW9Uc1hSUjZDRzYwZHBNUQ?oc=5",
       "query": "AI 반도체 주식"
     },
     {
@@ -566,6 +559,13 @@
       "source": "CEO Economy",
       "pub_date": "2026-12-25T15:06:37+09:00",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUnJMdzJQX20yT0Y3OVZhcnYxaml2RERUZmVXWEN5SkJUeWs0TTlhV0R3em1UZlc3aEd2M2NwYllidzE0TVAyMHVZV1RCYlNvcVkyX2I0TDJQVDMtWHVpdmYwenFzdw?oc=5",
+      "query": "AI 반도체 주식"
+    },
+    {
+      "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소",
+      "source": "제민일보",
+      "pub_date": "2026-12-25T08:29:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5",
       "query": "AI 반도체 주식"
     }
   ],
